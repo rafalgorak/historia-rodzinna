@@ -1098,7 +1098,21 @@ window.FAMILY_DATA = {
           paragraphs: [
             "Najstarsi udokumentowani Baranowie to Jan Baran i Małgorzata z domu Plezia, którzy pobrali się około 1795 r. w Chechłach (parafia Ropczyce) [dok]. Ich syn Mateusz Baran (ur. ok. 1811) 9 lutego 1836 r. poślubił w Chechłach 20-letnią Mariannę Górę, córkę Jana Góry i Rozalii z Jasków [dok].",
             "Mateusz miał 35 lat, gdy w lutym 1846 r. cyrkuł tarnowski ogarnęła rabacja galicyjska, a rok później klęska głodu i zaraza ziemniaczana. W kwietniu 1848 r. cesarski patent zniósł pańszczyznę, a dziesięć lat później przez Ropczyce przeszła kolej Karola Ludwika do Rzeszowa. Mateusz owdowiał, ożenił się powtórnie z Magdaleną (~1828) i zmarł przed lutym 1873 r. [dok]."
-          ]
+          ],
+          history: {
+            kicker: "Tło historyczne · Galicja i cyrkuł tarnowski",
+            title: "Pańszczyzna, rabacja 1846 roku, wielki głód i pierwsza kolej",
+            paragraphs: [
+              "Od pierwszego rozbioru Polski (1772) Chechły i Ropczyce należały do zaboru austriackiego (Galicji), a od 1775 r. wchodziły w skład cyrkułu tarnowskiego. Przez pierwsze dekady XIX wieku chłopi odrabiali ciężką pańszczyznę na pańskich polach i nie mogli swobodnie opuszczać wsi.",
+              "W lutym 1846 r. właśnie cyrkuł tarnowski stał się epicentrum rabacji galicyjskiej pod wodzą Jakuba Szeli ze Smarżowej — zaatakowano tu ok. 90% dworów, a w całej Galicji blisko 500. Zaraz po niej przyszły nieurodzaj, zaraza ziemniaczana i wielki głód lat 1847–1848. Przełomem okazał się dopiero patent cesarski z 17 kwietnia 1848 r. znoszący pańszczyznę oraz otwarcie w 1858 r. Kolei Galicyjskiej im. Karola Ludwika przez Ropczyce do Rzeszowa — otwierającej wiejskiej ludności drogę do pracy w miastach."
+            ],
+            facts: [
+              { date: "Luty 1846", text: "Rabacja galicyjska w cyrkule tarnowskim" },
+              { date: "1847–1848", text: "Zaraza ziemniaczana i wielki głód (ponad 227 tys. ofiar w 1847 r.)" },
+              { date: "17.04.1848", text: "Patent cesarski znoszący pańszczyznę w Galicji" },
+              { date: "1858", text: "Otwarcie linii kolejowej przez Ropczyce do Rzeszowa" }
+            ]
+          }
         },
         {
           heading: "Marianna i dopisek ołówkiem z 1877 roku",
@@ -1113,7 +1127,21 @@ window.FAMILY_DATA = {
           paragraphs: [
             "Około 1900 r. Marcin Baran — pracujący jako robotnik i wyrobnik — poślubił miejscową dziewczynę ze Zwięczycy, Jadwigę Mirek (ur. ok. 1876), córkę Stanisława Mirka i Agnieszki z domu Rak [dok]. Zamieszkali w domu Mirków pod numerem 173, gdzie 6 kwietnia 1912 r. zmarła teściowa Marcina, 65-letnia Agnieszka Mirek [dok]. Rodzina Jadwigi — zwłaszcza siostra Katarzyna z mężem Jakubem Koziołem — trzymała do chrztu dzieci Marcina i Jadwigi: Franciszka (ur. 24.08.1901, później ślusarza) i Stefanię (ur. 25.10.1906) [dok].",
             "W wojennym roku 1914 w Zwięczycy urodził się dziadek Stanisław Baran, syn Marcina [rodz]. Po II wojnie światowej poślubił Jadwigę z Wytrykowskich z podwarszawskiego Wołomina. Mieszkali w Zwięczycy (aż do 1 lipca 1976 r. należącej do gminy Racławówka, później Boguchwała, a od 2008 r. będącej dzielnicą Rzeszowa). Jadwiga zmarła ok. 1974 r., a Stanisław w latach 80., podczas odwiedzin u córki w Wąbrzeźnie na ziemi chełmińskiej, gdzie spoczął [rodz]."
-          ]
+          ],
+          history: {
+            kicker: "Tło historyczne · Podrzeszowska wieś w XX wieku",
+            title: "Front I wojny, zakłady COP, pacyfikacja Zwięczycy i powojenne migracje",
+            paragraphs: [
+              "Zwięczyca leżała u samych rogatek Rzeszowa, dlatego losy jej mieszkańców splotły się z historią miasta. W pierwszych miesiącach I wojny światowej (1914–1915) Rzeszów dwukrotnie zajmowały wojska rosyjskie, a w 1937 r. budowa Centralnego Okręgu Przemysłowego (m.in. wytwórni silników lotniczych PZL) przyniosła okolicy gwałtowny napływ pracy w przemyśle.",
+              "Podczas okupacji niemieckiej wieś przeżyła brutalną pacyfikację w nocy z 7 na 8 czerwca 1943 r. — rozstrzelano wówczas 19 mieszkańców, a ok. 24–25 wywieziono do obozu w Pustkowie. Po 1945 r. powojenne przemieszczenia ludności połączyły Podkarpacie z Mazowszem i Pomorzem: stąd małżeństwo Stanisława z Jadwigą z Wołomina oraz późniejsze więzi rodzinne z Wąbrzeźnem."
+            ],
+            facts: [
+              { date: "1914–1915", text: "Dwukrotna okupacja rosyjska Rzeszowa (jesień 1914 – maj 1915)" },
+              { date: "1937", text: "Budowa fabryki silników lotniczych PZL w ramach COP w Rzeszowie" },
+              { date: "7/8.06.1943", text: "Niemiecka pacyfikacja Zwięczycy (19 rozstrzelanych, wywózki do Pustkowa)" },
+              { date: "1976 / 2008", text: "Zmiana przynależności: gmina Racławówka → Boguchwała (1976) → Rzeszów (2008)" }
+            ]
+          }
         }
       ]
     },
@@ -1130,14 +1158,40 @@ window.FAMILY_DATA = {
           paragraphs: [
             "Najstarsza potwierdzona para w całym drzewie to Antoni i Teresa Bieńkowscy z Glinianki [dok]. Ich córka Magdalena (ur. ok. 1791) poślubiła w 1811 r. w Okuniewie Józefa Zakrzewskiego [dok] i dożyła 75 lat (zmarła 6 maja 1866 r. w Ossowie). Ich syn Karol Zakrzewski (1821–1856) w 1841 r. ożenił się z Elżbietą Kobrzak (Kobżak), urodzoną w 1822 r. w Bramkach Górnych w parafii Błonie jako córka Antoniego Kobrzaka i Marianny z domu Rudniak (rodzina mieszkała również w Pustelniku pod Stanisławowem) [dok].",
             "30 sierpnia 1858 r. w Okuniewie 17-letnia córka Karola i Elżbiety — Marianna Zakrzewska — wyszła za 21-letniego Adama Wytrykowskiego, urodzonego we wsi Brzozowica w parafii Dobre [dok]. Jego rodzice, Piotr Wytrykowski i Marianna z Perzanowskich, byli ślusarzami mieszkającymi w Lipinkach i osobiście błogosławili ślub w Okuniewie [dok]."
-          ]
+          ],
+          history: {
+            kicker: "Tło historyczne · Królestwo Polskie (zabór rosyjski)",
+            title: "Podwójne daty w księgach, uwłaszczenie 1864 roku i podwarszawskie rzemiosło",
+            paragraphs: [
+              "Okuniew, Kobyłka, Dobre, Pustelnik i Błonie leżały w Królestwie Polskim pod zaborem rosyjskim. Do 1867 r. księgi metrykalne pisano po polsku — dlatego akty Zakrzewskich i Wytrykowskich z Okuniewa (1856–1858) są tak czytelne. Po klęsce powstania styczniowego (1863–1864) władze carskie wprowadziły ukaz uwłaszczeniowy (1864), a od 1868 r. nakazały prowadzić metryki po rosyjsku, z podwójnym datowaniem (juliańskim i gregoriańskim — stąd zapisy w rodzaju „4 (16) maja 1890”).",
+              "Bliskość Warszawy sprawiała, że w okolicznych wsiach rozwijało się rzemiosło: ślusarze tacy jak Piotr Wytrykowski w Lipinkach czy kowale z Okuniewa znajdowali stałe zlecenia przy gospodarstwach, wozach i rosnących przedmieściach stolicy."
+            ],
+            facts: [
+              { date: "1862", text: "Otwarcie Kolei Warszawsko-Petersburskiej (przystanek w Wołominie)" },
+              { date: "1864", text: "Ukaz uwłaszczeniowy chłopów w Królestwie Polskim" },
+              { date: "od 1868", text: "Księgi parafialne po rosyjsku (cyrylicą) z podwójnymi datami (różnica 12–13 dni)" }
+            ]
+          }
         },
         {
           heading: "Lipinki, Kozły i Wołomin: trzy małżeństwa Stanisława",
           paragraphs: [
             "Syn Adama i Marianny — Stanisław Wytrykowski (ur. 1876 w Lipinkach, wyrobnik w Wołominie) — zaznał w młodości dwóch bolesnych strat [dok]. Pierwsza żona, Marianna z Rakowskich (ślub 1902 w Kozłach), zmarła w 1909 r., osierocając syna Aleksandra (zm. 1919). Druga żona, Julianna z Michalików pochodząca ze wsi Grabie w parafii Cygów (dziś Poświętne), zmarła 29 sierpnia 1910 r. w wieku 26 lat, sześć tygodni po narodzinach syna Stanisława [dok].",
             "31 stycznia 1911 r. w Kobyłce Stanisław poślubił 20-letnią Wiktorię Rybak (1890–1962), córkę Jana Rybaka — dróżnika kolei warszawsko-petersburskiej — i Franciszki z Dobrzenieckich [dok]. Z tego małżeństwa przyszło na świat siedmioro dzieci: Daniel (1912), Tadeusz Czesław (1914), Mieczysław Kazimierz (1916), Janina Władysława (1919), Stanisław (1924), Halina Maria (1930–1996) oraz babcia Jadwiga [dok/rodz]."
-          ]
+          ],
+          history: {
+            kicker: "Tło historyczne · Kolej, Wołomin i Bitwa Warszawska 1920",
+            title: "Rozwój Wołomina przy torach i front na progach rodzinnych wsi",
+            paragraphs: [
+              "To budowa linii Kolei Warszawsko-Petersburskiej (1862) przemieniła skromną osadę Wołomin w prężny ośrodek przemysłowy (ze słynną hutą szkła) i letniskowy. Posada dróżnika kolejowego, którą pełnił Jan Rybak, zapewniała stabilny dochód oraz służbowe mieszkanie przy torach — dlatego jego rodzina przeprowadzała się wzdłuż odcinka Rasztów – Lipka – Wołomin.",
+              "W sierpniu 1920 r. wielka historia przetoczyła się dokładnie przez rodzinne wsie: najcięższe boje Bitwy Warszawskiej rozgrywały się w Ossowie (gdzie wcześniej zmarła Magdalena Zakrzewska), pod Radzyminem, w Wołominie i Kobyłce. W 1919 r. Wołomin uzyskał prawa miejskie, a w 1924 r. erygowano tu samodzielną parafię Matki Bożej Częstochowskiej."
+            ],
+            facts: [
+              { date: "1919", text: "Nadanie Wołominowi praw miejskich" },
+              { date: "VIII 1920", text: "Bitwa Warszawska pod Ossowem, Wołominem, Kobyłką i Radzyminem" },
+              { date: "1924 / 1934", text: "Nowa parafia MBCz w Wołominie (1924) i cmentarz parafialny (1934)" }
+            ]
+          }
         },
         {
           heading: "Stanisław Wytrykowski (ur. 1924): Powstanie Warszawskie i brytyjski ślad",
@@ -1145,6 +1199,19 @@ window.FAMILY_DATA = {
             "Urodzony 24 listopada 1924 r. w Wołominie Stanisław Wytrykowski walczył w Powstaniu Warszawskim jako strzelec Armii Krajowej [dok]. Po kapitulacji Żoliborza 30 września 1944 r. trafił do niemieckiej niewoli — Stalagu XI-A Altengrabow (nr jeniecki 45589, Kommando 301/3 Gröningen) [dok].",
             "W brytyjskich archiwach (FreeBMD, UK Probate i The National Archives w Kew) odnaleźliśmy wyjątkowo spójny powojenny ślad [dok/q]: w 1948 r. w Coventry Stanislaw Wytrykowski poślubił Irlandkę Anne Lonergan (ur. 13.03.1924 w Mitchelstown, County Cork). W lipcu 1959 r. otrzymał obywatelstwo brytyjskie jako Stanislaw Walerian Wytrykowski (certyfikat HO 334/425/55285), a zmarł 22 marca 1996 r. (Probate Birmingham). Imiona dzieci z Coventry (Daniel, Halina) odpowiadają rodzeństwu powstańca — pełne potwierdzenie tożsamości przyniesie akt ślubu z GRO lub testament z 1996 r."
           ],
+          history: {
+            kicker: "Tło historyczne · Powstanie Warszawskie i polskie Coventry",
+            title: "Z Żoliborza przez Stalag XI-A na powojenną emigrację w Wielkiej Brytanii",
+            paragraphs: [
+              "Po kapitulacji Żoliborza 30 września 1944 r. powstańcy z obwodu „Żywiciel” — objęci prawami jeńców wojennych — trafili w większości do wielkiego Stalagu XI-A w Altengrabow w Saksonii-Anhalt i okolicznych komand pracy. Po wyzwoleniu obozu wiosną 1945 r. część młodych jeńców dołączyła na Zachodzie do Polskich Sił Zbrojnych.",
+              "Dla żołnierzy, którzy nie wrócili do powojennej Polski, rząd brytyjski utworzył Polski Korpus Przysposobienia i Rozmieszczenia (PKPR). Tysiące Polaków osiadło w odbudowującym się po nalotach, przemysłowym Coventry (ośrodku motoryzacji i lotnictwa w West Midlands), gdzie pod koniec lat 50. wielu z nich przyjęło brytyjskie obywatelstwo."
+            ],
+            facts: [
+              { date: "30.09.1944", text: "Kapitulacja Żoliborza — powstańcy trafiają do Stalagu XI-A Altengrabow" },
+              { date: "1945–1949", text: "Wyzwolenie obozów jenieckich i osiedlanie byłych żołnierzy przez PKPR w UK" },
+              { date: "1959", text: "Naturalizacje polskich emigrantów w Coventry (akta HO 334 w Kew)" }
+            ]
+          },
           callout: "Dostępne archiwa w Kew (HO 334/425/55285) oraz cyfrowy rejestr spadkowy UK Probate (nr 9651211545) pozwalają w prosty sposób zweryfikować dokładną datę urodzenia i imiona rodziców Stanisława z Coventry."
         }
       ]
@@ -1162,14 +1229,40 @@ window.FAMILY_DATA = {
           paragraphs: [
             "7 lutego 1893 r. w parafii Łańcut-Fara 25-letni wyrobnik Tomasz Górak (syn nieżyjących już rolników Marcina Góraka i Marianny z Ptaków) poślubił 20-letnią Katarzynę Juchę (ur. 18.05.1872, córkę Walentego Juchy i Zofii z Kotów) [dok].",
             "W domu pod numerem 134 w Soninie przyszło na świat co najmniej dziesięcioro dzieci. Aż sześciu chłopców zmarło w niemowlęctwie lub wczesnym dzieciństwie między 1896 a 1915 rokiem — najmłodszy, Dominik, przeżył zaledwie 14 dni (marzec 1915, zapalenie płuc) [dok]. Dorosłości dożyła czwórka: Julia (ślub 1921), Robert (1903–1930, zmarł młodo na grypę w Łańcucie), Zofia (ślub 1934) oraz dziadek Jan Górak (ur. 13/15.06.1908) [dok]. Tomasz zmarł w 1926 r. na zapalenie płuc (59 l.), a Katarzyna przeżyła go o czternaście lat, umierając we wrześniu 1940 r. [dok]."
-          ]
+          ],
+          history: {
+            kicker: "Tło historyczne · Ziemia łańcucka w Galicji",
+            title: "Dobra Potockich, „nędza galicyjska” i życie przed erą antybiotyków",
+            paragraphs: [
+              "Pod koniec XIX wieku wsie parafii łańcuckiej — Sonina, Wola Dalsza i Głuchów — leżały w kręgu wielkiej ordynacji Potockich z Łańcuta. Galicyjska wieś zmagała się wtedy z przeludnieniem i rozdrobnieniem gruntów (przysłowiowa „nędza galicyjska”), które zmuszały wielu gospodarzy do pracy wyrobniczej lub emigracji zarobkowej do Ameryki.",
+              "Dramat sześciu małych synów Tomasza i Katarzyny (1896–1915) oraz przedwczesna śmierć 27-letniego Roberta na grypę w 1930 r. oddają realia czasów sprzed antybiotyków i powszechnych szczepień — śmiertelność niemowląt na wsi sięgała 20–25%, a zapalenie płuc było jedną z głównych przyczyn zgonów. W latach 1914–1915 przez powiat łańcucki przetoczył się również front I wojny światowej (w marcu 1915 r., podczas rosyjskiej okupacji okolic Łańcuta, zmarł dwutygodniowy Dominik)."
+            ],
+            facts: [
+              { date: "1870–1914", text: "Rozdrobnienie gospodarstw, praca wyrobnicza i wielka emigracja z Galicji" },
+              { date: "1914–1915", text: "Front I wojny światowej i okupacja rosyjska powiatu łańcuckiego" },
+              { date: "przed 1945", text: "Brak antybiotyków — wysoka śmiertelność z powodu zapalenia płuc i grypy" }
+            ]
+          }
         },
         {
           heading: "Wola Dalsza i Głuchów: Więckowie, Fryniowie i ślub w 1937 roku",
           paragraphs: [
             "Po stronie babci Zofii z domu Więcek (ur. 01.05.1913 w Woli Dalszej) dokumenty sięgają połowy XIX wieku [dok]. Jej rodzice — Józef Więcek (ur. 24.03.1870, syn Tomasza Więcka i Marii z Kozdroniów) oraz Józefa Fryń (ur. 15.02.1884 [?]) — pobrali się 13 stycznia 1909 r. w Woli Dalszej nr 129 [dok]. Rodzice Józefy, Walenty Fryń (ur. 16.04.1843 – zm. 25.02.1920) i Anastazja z Borczów (zm. 19.02.1918, 67 l.), mieszkali w tej samej wsi pod numerem 106 [dok].",
             "29 kwietnia 1937 r. w Głuchowie Jan Górak poślubił Zofię Więcek (akt 3/1937) [dok]. Na marginesie tej księgi urzędnik USC Łańcut dopisał później niebieskim długopisem datę śmierci Jana: 23 listopada 1966 r. w Soninie [dok]."
-          ]
+          ],
+          history: {
+            kicker: "Tło historyczne · Dwór, wieś i księgi łańcuckiej fary",
+            title: "Służba dworska, II Rzeczpospolita i rola parafii jako USC",
+            paragraphs: [
+              "W metrykach Woli Dalszej i okolic widać strukturę ówczesnej wsi: obok samodzielnych rolników żyli wyrobnicy dniówkowi (mercenarii) oraz służba dworska (famuli aulici — jak brat Józefa, Feliks Więcek, pracujący we dworze pod Jarosławiem). Nazwisko Górak — jedno z najczęstszych na ziemi łańcuckiej — wywodzi się od dawnego określenia mieszkańców terenów wyżej położonych lub przybyszów z gór.",
+              "Po odzyskaniu niepodległości w 1918 r. na Rzeszowszczyźnie aż do 1945 r. utrzymano galicyjski system metrykalny: księgi kościelne miały moc państwowych aktów stanu cywilnego. Dlatego akt ślubu Jana Góraka i Zofii Więcek z 1937 r. trafił do księgi parafialnej Łańcut-Fara, a dopiero powojenny USC dopisywał na nim późniejsze adnotacje."
+            ],
+            facts: [
+              { date: "1918", text: "Powrót ziemi łańcuckiej do niepodległej II Rzeczypospolitej" },
+              { date: "do 1945", text: "Parafie w dawnej Galicji pełniły rolę urzędów stanu cywilnego" },
+              { date: "1937–1939", text: "Ożywienie gospodarcze regionu dzięki budowie COP" }
+            ]
+          }
         }
       ]
     },
@@ -1187,6 +1280,20 @@ window.FAMILY_DATA = {
             "Marian Sitek pracował na kolei w Łupkowie (ważnej stacji przy tunelu kolejowym pod Przełęczą Łupkowską) [rodz]. Z żoną Karoliną (nazwisko panieńskie jeszcze nieustalone) miał syna Wiktora Sitka, urodzonego 29 kwietnia 1926 r. w Łupkowie i ochrzczonego w parafii rzymskokatolickiej w Komańczy [rodz].",
             "Wiktor Sitek zmarł 11 października 1991 r. i spoczywa na Cmentarzu Pobitno w Rzeszowie (sektor XXXII, rząd 1, grób 1) [dok]. Na tej samej tablicy nagrobnej widnieje Krystyna Sitek (1924 – 19.12.1994) [dok]."
           ],
+          history: {
+            kicker: "Tło historyczne · Kolej karpacka i bieszczadzkie pogranicze",
+            title: "Tunel pod Przełęczą Łupkowską, pogranicze łemkowskie i powojenny Rzeszów",
+            paragraphs: [
+              "Łupków zawdzięczał swoje znaczenie strategicznej Pierwszej Węgiersko-Galicyjskiej Kolei Żelaznej, otwartej w latach 1872–1874. Wydrążony pod Przełęczą Łupkowską tunel kolejowy łączył Galicję ze Słowacją i Węgrami, a przy stacji granicznej powstała osada polskich rodzin kolejarskich — takich jak rodzina Mariana i Karoliny Sitków.",
+              "Przed II wojną światową dolina Osławy (Komańcza, Łupków) była wielokulturowym pograniczem polsko-łemkowskim z przewagą ludności greckokatolickiej — stąd w internetowych indeksach z tamtych stron dominują właśnie starsze księgi greckokatolickie. Jesienią 1944 r. rejon przełęczy karpackich stał się areną zaciętych walk (tunel wysadzono, a stary Łupków niemal całkowicie zniszczono), a lata 1945–1947 przyniosły przesiedlenia. Wielu dawnych mieszkańców Bieszczadów rozpoczęło wtedy nowe życie w Rzeszowie, który w lipcu 1945 r. został stolicą nowego województwa."
+            ],
+            facts: [
+              { date: "1874", text: "Otwarcie tunelu kolejowego pod Przełęczą Łupkowską (trasa Przemyśl – Węgry)" },
+              { date: "1918–1939", text: "Łupków graniczną stacją II RP i skupiskiem rodzin kolejarskich" },
+              { date: "Jesień 1944", text: "Walki w Karpatach oraz zniszczenie tunelu i starego Łupkowa" },
+              { date: "07.07.1945", text: "Utworzenie województwa rzeszowskiego i powojenny rozwój Rzeszowa" }
+            ]
+          },
           callout: "Najważniejszy kolejny dokument dla tej gałęzi to odpis zupełny aktu urodzenia Wiktora (29.04.1926, USC Komańcza) oraz aktu zgonu (1991, USC Rzeszów) — ujawnią nazwisko panieńskie Karoliny i pochodzenie Mariana Sitka."
         }
       ]

@@ -143,6 +143,20 @@
     `;
   }
 
+  function scrollerBarHtml(canvasId) {
+    return `
+      <div class="tree-scroller-bar" data-scroller-for="${canvasId}">
+        <button type="button" class="scroll-step-btn" data-scroll-dir="-1" title="Przesuń w lewo">&larr; Lewo</button>
+        <div class="scroll-range-wrap">
+          <span class="scroll-range-label">Przesuń drzewo:</span>
+          <input type="range" class="tree-scroll-slider" min="0" max="100" value="0" aria-label="Przewijanie poziome drzewa" />
+        </div>
+        <button type="button" class="scroll-step-btn" data-scroll-center="1" title="Wyśrodkuj drzewo">Środek</button>
+        <button type="button" class="scroll-step-btn" data-scroll-dir="1" title="Przesuń w prawo">Prawo &rarr;</button>
+      </div>
+    `;
+  }
+
   function buildBaranowieTree(showSiblings, onlyDirect) {
     const edges = [
       { from: "couple-jan-malgorzata", to: "mateusz_baran", strong: true },
@@ -172,91 +186,94 @@
             </div>
             <span class="sub">5 pokoleń (od ok. 1795)</span>
           </div>
-          <div id="canvas-baranowie" class="tree-canvas">
-            <svg class="connector-svg"></svg>
-            <div class="tree-rows">
-              <div>
-                <div class="gen-label">Pokolenie I · 4×pradziadkowie (Chechły, par. Ropczyce, ok. 1795)</div>
-                <div class="grid-12">
-                  <div data-node="couple-jan-malgorzata" class="col-7 couple-box-soft grid-2">
-                    ${personCard("jan_baran_st", { compact: true })}
-                    ${personCard("malgorzata_plezia", { compact: true })}
-                  </div>
-                  <div class="col-5">${personCard("jan_gora", { compact: true })}</div>
-                </div>
-              </div>
-              <div>
-                <div class="gen-label">Pokolenie II · 3×pradziadkowie (Chechły, rabacja 1846, uwłaszczenie 1848)</div>
-                <div class="grid-12">
-                  ${showSiblings ? `<div class="col-4">${personCard("sib_baran_1", { compact: true })}</div>` : ""}
-                  <div data-node="couple-mateusz-marianna" class="${showSiblings ? "col-8" : "col-8 start-3"} couple-box">
-                    <div class="marriage-center"><span class="marriage-tag">Ślub 09.02.1836 · Chechły</span></div>
-                    <div class="grid-2">
-                      ${personCard("mateusz_baran", { compact: true })}
-                      ${personCard("marianna_gora", { compact: true })}
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div>
-                <div class="gen-label">Pokolenie III · Prapradziadkowie (Ropczyce/Rzeszów oraz Mirkowie ze Zwięczycy 173)</div>
-                <div class="grid-12">
-                  <div class="col-5">${personCard("marianna_baran")}</div>
-                  <div data-node="couple-stanislaw-agnieszka" class="col-7 couple-box-soft">
-                    <div class="marriage-center"><span class="marriage-tag">Dom Mirków · Zwięczyca nr 173</span></div>
-                    <div class="grid-2">
-                      ${personCard("stanislaw_mirek", { compact: true })}
-                      ${personCard("agnieszka_rak", { compact: true })}
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div>
-                <div class="gen-label">Pokolenie IV · Pradziadkowie (Zwięczyca nr 173)</div>
-                <div class="grid-12">
-                  <div data-node="couple-marcin-jadwiga" class="${showSiblings ? "col-8" : "col-8 start-3"} couple-box">
-                    <div class="marriage-center"><span class="marriage-tag">Ślub ok. 1900 · Zwięczyca nr 173</span></div>
-                    <div class="grid-2">
-                      ${personCard("marcin_baran")}
-                      ${personCard("jadwiga_mirek")}
-                    </div>
-                  </div>
-                  ${showSiblings ? `<div class="col-4">${personCard("sib_mirkowie", { compact: true })}</div>` : ""}
-                </div>
-              </div>
-              <div>
-                <div class="gen-label">Pokolenie V · Dziadkowie (Stanisław Baran × Jadwiga Wytrykowska) i rodzeństwo</div>
-                ${onlyDirect ? `
+          ${scrollerBarHtml("canvas-baranowie")}
+          <div class="tree-viewport" data-viewport-for="canvas-baranowie">
+            <div id="canvas-baranowie" class="tree-canvas">
+              <svg class="connector-svg"></svg>
+              <div class="tree-rows">
+                <div>
+                  <div class="gen-label">Pokolenie I · 4×pradziadkowie (Chechły, par. Ropczyce, ok. 1795)</div>
                   <div class="grid-12">
-                    <div data-node="couple-stanislaw-jadwiga-b" class="col-8 start-3 couple-box">
-                      <div class="marriage-center"><span class="marriage-tag">Ślub po 1945 · Rzeszów / Boguchwała (d. Racławówka)</span></div>
-                      <div class="grid-2">
-                        ${personCard("stanislaw_baran")}
-                        ${personCard("jadwiga_w_baran")}
-                      </div>
+                    <div data-node="couple-jan-malgorzata" class="col-7 couple-box-soft grid-2">
+                      ${personCard("jan_baran_st", { compact: true })}
+                      ${personCard("malgorzata_plezia", { compact: true })}
                     </div>
+                    <div class="col-5">${personCard("jan_gora", { compact: true })}</div>
                   </div>
-                ` : `
+                </div>
+                <div>
+                  <div class="gen-label">Pokolenie II · 3×pradziadkowie (Chechły, rabacja 1846, uwłaszczenie 1848)</div>
                   <div class="grid-12">
-                    <div class="col-4">
+                    ${showSiblings ? `<div class="col-4">${personCard("sib_baran_1", { compact: true })}</div>` : ""}
+                    <div data-node="couple-mateusz-marianna" class="${showSiblings ? "col-8" : "col-8 start-3"} couple-box">
+                      <div class="marriage-center"><span class="marriage-tag">Ślub 09.02.1836 · Chechły</span></div>
                       <div class="grid-2">
-                        ${personCard("franciszek_baran", { compact: true })}
-                        ${personCard("stefania_baran", { compact: true })}
-                      </div>
-                      <div class="hyp-box">
-                        <div class="hyp-label">Hipoteza pokrewieństwa [?]</div>
-                        ${personCard("irena_baran", { compact: true })}
-                      </div>
-                    </div>
-                    <div data-node="couple-stanislaw-jadwiga-b" class="col-8 couple-box">
-                      <div class="marriage-center"><span class="marriage-tag">Ślub po 1945 · Rzeszów / Boguchwała (d. Racławówka)</span></div>
-                      <div class="grid-2">
-                        ${personCard("stanislaw_baran")}
-                        ${personCard("jadwiga_w_baran")}
+                        ${personCard("mateusz_baran", { compact: true })}
+                        ${personCard("marianna_gora", { compact: true })}
                       </div>
                     </div>
                   </div>
-                `}
+                </div>
+                <div>
+                  <div class="gen-label">Pokolenie III · Prapradziadkowie (Ropczyce/Rzeszów oraz Mirkowie ze Zwięczycy 173)</div>
+                  <div class="grid-12">
+                    <div class="col-5">${personCard("marianna_baran")}</div>
+                    <div data-node="couple-stanislaw-agnieszka" class="col-7 couple-box-soft">
+                      <div class="marriage-center"><span class="marriage-tag">Dom Mirków · Zwięczyca nr 173</span></div>
+                      <div class="grid-2">
+                        ${personCard("stanislaw_mirek", { compact: true })}
+                        ${personCard("agnieszka_rak", { compact: true })}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div class="gen-label">Pokolenie IV · Pradziadkowie (Zwięczyca nr 173)</div>
+                  <div class="grid-12">
+                    <div data-node="couple-marcin-jadwiga" class="${showSiblings ? "col-8" : "col-8 start-3"} couple-box">
+                      <div class="marriage-center"><span class="marriage-tag">Ślub ok. 1900 · Zwięczyca nr 173</span></div>
+                      <div class="grid-2">
+                        ${personCard("marcin_baran")}
+                        ${personCard("jadwiga_mirek")}
+                      </div>
+                    </div>
+                    ${showSiblings ? `<div class="col-4">${personCard("sib_mirkowie", { compact: true })}</div>` : ""}
+                  </div>
+                </div>
+                <div>
+                  <div class="gen-label">Pokolenie V · Dziadkowie (Stanisław Baran × Jadwiga Wytrykowska) i rodzeństwo</div>
+                  ${onlyDirect ? `
+                    <div class="grid-12">
+                      <div data-node="couple-stanislaw-jadwiga-b" class="col-8 start-3 couple-box">
+                        <div class="marriage-center"><span class="marriage-tag">Ślub po 1945 · Rzeszów / Boguchwała (d. Racławówka)</span></div>
+                        <div class="grid-2">
+                          ${personCard("stanislaw_baran")}
+                          ${personCard("jadwiga_w_baran")}
+                        </div>
+                      </div>
+                    </div>
+                  ` : `
+                    <div class="grid-12">
+                      <div class="col-5">
+                        <div class="grid-2">
+                          ${personCard("franciszek_baran", { compact: true })}
+                          ${personCard("stefania_baran", { compact: true })}
+                        </div>
+                        <div class="hyp-box">
+                          <div class="hyp-label">Hipoteza pokrewieństwa [?]</div>
+                          ${personCard("irena_baran", { compact: true })}
+                        </div>
+                      </div>
+                      <div data-node="couple-stanislaw-jadwiga-b" class="col-7 couple-box">
+                        <div class="marriage-center"><span class="marriage-tag">Ślub po 1945 · Rzeszów / Boguchwała (d. Racławówka)</span></div>
+                        <div class="grid-2">
+                          ${personCard("stanislaw_baran")}
+                          ${personCard("jadwiga_w_baran")}
+                        </div>
+                      </div>
+                    </div>
+                  `}
+                </div>
               </div>
             </div>
           </div>
@@ -303,99 +320,102 @@
             </div>
             <span class="sub">7 pokoleń (od XVIII w.)</span>
           </div>
-          <div id="canvas-wytrykowscy" class="tree-canvas">
-            <svg class="connector-svg"></svg>
-            <div class="tree-rows">
-              <div>
-                <div class="gen-label">Pokolenia I–II · 4× i 3×pradziadkowie (Glinianka, Błonie, Pustelnik, Okuniew, Lipinki)</div>
-                <div class="grid-12">
-                  <div class="col-4">${personCard("piotr_w_marianna_p", { compact: true })}</div>
-                  <div class="col-4" style="display:flex;flex-direction:column;gap:0.6rem;">
-                    ${personCard("antoni_teresa_b", { compact: true })}
-                    ${personCard("jozef_magdalena_z", { compact: true })}
-                  </div>
-                  <div class="col-4">${personCard("antoni_marianna_k", { compact: true })}</div>
-                </div>
-              </div>
-              <div>
-                <div class="gen-label">Pokolenie III · Rodzice Marianny Zakrzewskiej (Kaleń, par. Okuniew)</div>
-                <div class="grid-12">
-                  <div data-node="couple-karol-elzbieta" class="col-8 start-5 couple-box-soft">
-                    <div class="marriage-center"><span class="marriage-tag">Ślub 1841 (akt 12) · Okuniew</span></div>
-                    <div class="grid-2">
-                      ${personCard("karol_zakrzewski", { compact: true })}
-                      ${personCard("elzbieta_kobrzak", { compact: true })}
+          ${scrollerBarHtml("canvas-wytrykowscy")}
+          <div class="tree-viewport" data-viewport-for="canvas-wytrykowscy">
+            <div id="canvas-wytrykowscy" class="tree-canvas wide">
+              <svg class="connector-svg"></svg>
+              <div class="tree-rows">
+                <div>
+                  <div class="gen-label">Pokolenia I–II · 4× i 3×pradziadkowie (Glinianka, Błonie, Pustelnik, Okuniew, Lipinki)</div>
+                  <div class="grid-12">
+                    <div class="col-4">${personCard("piotr_w_marianna_p", { compact: true })}</div>
+                    <div class="col-4" style="display:flex;flex-direction:column;gap:0.75rem;">
+                      ${personCard("antoni_teresa_b", { compact: true })}
+                      ${personCard("jozef_magdalena_z", { compact: true })}
                     </div>
+                    <div class="col-4">${personCard("antoni_marianna_k", { compact: true })}</div>
                   </div>
                 </div>
-              </div>
-              <div>
-                <div class="gen-label">Pokolenie IV · Prapradziadkowie (Wytrykowscy i Rybakowie)</div>
-                <div class="grid-2">
-                  <div data-node="couple-adam-marianna" class="couple-box">
-                    <div class="marriage-center"><span class="marriage-tag">Ślub 30.08.1858 (akt 22) · Okuniew</span></div>
-                    <div class="grid-2">
-                      ${personCard("adam", { compact: true })}
-                      ${personCard("marianna_z", { compact: true })}
-                    </div>
-                  </div>
-                  <div data-node="couple-jan-franciszka" class="couple-box-soft">
-                    <div class="marriage-center"><span class="marriage-tag">Rasztów · Lipka · Wołomin</span></div>
-                    <div class="grid-2">
-                      ${personCard("jan_r", { compact: true })}
-                      ${personCard("franciszka_d", { compact: true })}
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div>
-                <div class="gen-label">Pokolenie V · Pradziadkowie (Wołomin / Kobyłka)</div>
-                <div class="grid-12">
-                  ${showSiblings ? `<div class="col-3">${personCard("sib_wytrykowscy", { compact: true })}</div>` : ""}
-                  <div data-node="couple-stanislaw-wiktoria" class="${showSiblings ? "col-6" : "col-8 start-3"} couple-box">
-                    <div class="marriage-center"><span class="marriage-tag">3. ślub: 31.01.1911 · Kobyłka (akt 17)</span></div>
-                    <div class="grid-2">
-                      ${personCard("stanislaw")}
-                      ${personCard("wiktoria")}
-                    </div>
-                  </div>
-                  ${showSiblings ? `<div class="col-3">${personCard("sib_rybakowie", { compact: true })}</div>` : ""}
-                </div>
-                ${showPrev ? `
-                  <div class="prev-marriages-box">
-                    <div class="gen-label" style="margin-bottom:0.45rem;">Poprzednie małżeństwa Stanisława Wytrykowskiego (przed 1911 r.)</div>
-                    <div class="grid-2">
-                      <div class="arrow-row">
-                        <div class="flex-1">${personCard("marianna_rak", { compact: true })}</div>
-                        <span style="color:var(--ink-muted);font-weight:700;">&rarr;</span>
-                        <div class="flex-1">${personCard("aleksander", { compact: true })}</div>
-                      </div>
-                      <div class="arrow-row">
-                        <div class="flex-1">${personCard("julianna_m", { compact: true })}</div>
-                        <span style="color:var(--ink-muted);font-weight:700;">&rarr;</span>
-                        <div class="flex-1">${personCard("stanislaw_1910", { compact: true })}</div>
+                <div>
+                  <div class="gen-label">Pokolenie III · Rodzice Marianny Zakrzewskiej (Kaleń, par. Okuniew)</div>
+                  <div class="grid-12">
+                    <div data-node="couple-karol-elzbieta" class="col-8 start-5 couple-box-soft">
+                      <div class="marriage-center"><span class="marriage-tag">Ślub 1841 (akt 12) · Okuniew</span></div>
+                      <div class="grid-2">
+                        ${personCard("karol_zakrzewski", { compact: true })}
+                        ${personCard("elzbieta_kobrzak", { compact: true })}
                       </div>
                     </div>
                   </div>
-                ` : ""}
-              </div>
-              <div>
-                <div class="gen-label">Pokolenie VI · Babcia Jadwiga oraz rodzeństwo z Wołomina</div>
-                ${onlyDirect ? `
-                  <div style="max-width:300px;margin:0 auto;">${personCard("jadwiga_w_baran")}</div>
-                ` : `
-                  <div style="display:flex;flex-direction:column;gap:0.75rem;">
-                    <div class="grid-6">
-                      ${personCard("daniel", { compact: true })}
-                      ${personCard("tadeusz", { compact: true })}
-                      ${personCard("mieczyslaw", { compact: true })}
-                      ${personCard("janina", { compact: true })}
-                      ${personCard("stanislaw_1924", { compact: true })}
-                      ${personCard("halina", { compact: true })}
+                </div>
+                <div>
+                  <div class="gen-label">Pokolenie IV · Prapradziadkowie (Wytrykowscy i Rybakowie)</div>
+                  <div class="grid-2">
+                    <div data-node="couple-adam-marianna" class="couple-box">
+                      <div class="marriage-center"><span class="marriage-tag">Ślub 30.08.1858 (akt 22) · Okuniew</span></div>
+                      <div class="grid-2">
+                        ${personCard("adam", { compact: true })}
+                        ${personCard("marianna_z", { compact: true })}
+                      </div>
                     </div>
-                    <div style="max-width:320px;margin:0 auto;width:100%;">${personCard("jadwiga_w_baran")}</div>
+                    <div data-node="couple-jan-franciszka" class="couple-box-soft">
+                      <div class="marriage-center"><span class="marriage-tag">Rasztów · Lipka · Wołomin</span></div>
+                      <div class="grid-2">
+                        ${personCard("jan_r", { compact: true })}
+                        ${personCard("franciszka_d", { compact: true })}
+                      </div>
+                    </div>
                   </div>
-                `}
+                </div>
+                <div>
+                  <div class="gen-label">Pokolenie V · Pradziadkowie (Wołomin / Kobyłka)</div>
+                  <div class="grid-12">
+                    ${showSiblings ? `<div class="col-3">${personCard("sib_wytrykowscy", { compact: true })}</div>` : ""}
+                    <div data-node="couple-stanislaw-wiktoria" class="${showSiblings ? "col-6" : "col-6 start-4"} couple-box">
+                      <div class="marriage-center"><span class="marriage-tag">3. ślub: 31.01.1911 · Kobyłka (akt 17)</span></div>
+                      <div class="grid-2">
+                        ${personCard("stanislaw")}
+                        ${personCard("wiktoria")}
+                      </div>
+                    </div>
+                    ${showSiblings ? `<div class="col-3">${personCard("sib_rybakowie", { compact: true })}</div>` : ""}
+                  </div>
+                  ${showPrev ? `
+                    <div class="prev-marriages-box">
+                      <div class="gen-label" style="margin-bottom:0.45rem;">Poprzednie małżeństwa Stanisława Wytrykowskiego (przed 1911 r.)</div>
+                      <div class="grid-2">
+                        <div class="arrow-row">
+                          <div class="flex-1">${personCard("marianna_rak", { compact: true })}</div>
+                          <span style="color:var(--ink-muted);font-weight:700;">&rarr;</span>
+                          <div class="flex-1">${personCard("aleksander", { compact: true })}</div>
+                        </div>
+                        <div class="arrow-row">
+                          <div class="flex-1">${personCard("julianna_m", { compact: true })}</div>
+                          <span style="color:var(--ink-muted);font-weight:700;">&rarr;</span>
+                          <div class="flex-1">${personCard("stanislaw_1910", { compact: true })}</div>
+                        </div>
+                      </div>
+                    </div>
+                  ` : ""}
+                </div>
+                <div>
+                  <div class="gen-label">Pokolenie VI · Babcia Jadwiga oraz rodzeństwo z Wołomina</div>
+                  ${onlyDirect ? `
+                    <div style="max-width:340px;margin:0 auto;">${personCard("jadwiga_w_baran")}</div>
+                  ` : `
+                    <div style="display:flex;flex-direction:column;gap:0.85rem;">
+                      <div class="grid-6">
+                        ${personCard("daniel", { compact: true })}
+                        ${personCard("tadeusz", { compact: true })}
+                        ${personCard("mieczyslaw", { compact: true })}
+                        ${personCard("janina", { compact: true })}
+                        ${personCard("stanislaw_1924", { compact: true })}
+                        ${personCard("halina", { compact: true })}
+                      </div>
+                      <div style="max-width:340px;margin:0 auto;width:100%;">${personCard("jadwiga_w_baran")}</div>
+                    </div>
+                  `}
+                </div>
               </div>
             </div>
           </div>
@@ -436,67 +456,52 @@
             </div>
             <span class="sub">4 pokolenia [dok]</span>
           </div>
-          <div id="canvas-gorakowie" class="tree-canvas">
-            <svg class="connector-svg"></svg>
-            <div class="tree-rows">
-              <div>
-                <div class="gen-label">Pokolenie I · Prapradziadkowie (od 1843 r., Sonina i Wola Dalsza)</div>
-                <div class="grid-12">
-                  <div data-node="couple-marcin-marianna" class="col-4 couple-box-soft grid-2">
-                    ${personCard("marcin_gorak", { compact: true })}
-                    ${personCard("marianna_ptak", { compact: true })}
-                  </div>
-                  <div data-node="couple-walenty-zofia" class="col-4 couple-box-soft grid-2">
-                    ${personCard("walenty_jucha", { compact: true })}
-                    ${personCard("zofia_kot", { compact: true })}
-                  </div>
-                  <div class="col-2">${personCard("tomasz_wiecek", { compact: true })}</div>
-                  <div class="col-2">${personCard("walenty_fryn", { compact: true })}</div>
-                </div>
-              </div>
-              <div>
-                <div class="gen-label">Pokolenie II · Pradziadkowie (Sonina 134 oraz Wola Dalsza 129)</div>
-                <div class="grid-12">
-                  ${showSiblings ? `<div class="col-2">${personCard("sib_gorak_2", { compact: true })}</div>` : ""}
-                  <div data-node="couple-tomasz-katarzyna" class="${showSiblings ? "col-5" : "col-6"} couple-box">
-                    <div class="marriage-center"><span class="marriage-tag">Ślub 07.02.1893 · Sonina (akt 3)</span></div>
-                    <div class="grid-2">
-                      ${personCard("tomasz_gorak", { compact: true })}
-                      ${personCard("katarzyna_jucha", { compact: true })}
-                    </div>
-                  </div>
-                  <div data-node="couple-jozef-jozefa" class="${showSiblings ? "col-3" : "col-6"} couple-box">
-                    <div class="marriage-center"><span class="marriage-tag">Ślub 13.01.1909 · Wola Dalsza</span></div>
-                    <div class="grid-2">
-                      ${personCard("jozef_wiecek", { compact: true })}
-                      ${personCard("jozefa_fryn", { compact: true })}
-                    </div>
-                  </div>
-                  ${showSiblings ? `<div class="col-2">${personCard("feliks_wiecek", { compact: true })}</div>` : ""}
-                </div>
-              </div>
-              <div>
-                <div class="gen-label">Pokolenie III · Dziadkowie (Jan Górak × Zofia Więcek) i rodzeństwo Jana</div>
-                ${onlyDirect ? `
+          ${scrollerBarHtml("canvas-gorakowie")}
+          <div class="tree-viewport" data-viewport-for="canvas-gorakowie">
+            <div id="canvas-gorakowie" class="tree-canvas extra-wide">
+              <svg class="connector-svg"></svg>
+              <div class="tree-rows">
+                <div>
+                  <div class="gen-label">Pokolenie I · Prapradziadkowie (od 1843 r., Sonina i Wola Dalsza)</div>
                   <div class="grid-12">
-                    <div data-node="couple-jan-zofia" class="col-8 start-3 couple-box">
-                      <div class="marriage-center"><span class="marriage-tag">Ślub 29.04.1937 · Głuchów (akt 3)</span></div>
+                    <div data-node="couple-marcin-marianna" class="col-4 couple-box-soft grid-2">
+                      ${personCard("marcin_gorak", { compact: true })}
+                      ${personCard("marianna_ptak", { compact: true })}
+                    </div>
+                    <div data-node="couple-walenty-zofia" class="col-4 couple-box-soft grid-2">
+                      ${personCard("walenty_jucha", { compact: true })}
+                      ${personCard("zofia_kot", { compact: true })}
+                    </div>
+                    <div class="col-2">${personCard("tomasz_wiecek", { compact: true })}</div>
+                    <div class="col-2">${personCard("walenty_fryn", { compact: true })}</div>
+                  </div>
+                </div>
+                <div>
+                  <div class="gen-label">Pokolenie II · Pradziadkowie (Sonina 134 oraz Wola Dalsza 129)</div>
+                  <div class="grid-12">
+                    ${showSiblings ? `<div class="col-2">${personCard("sib_gorak_2", { compact: true })}</div>` : ""}
+                    <div data-node="couple-tomasz-katarzyna" class="${showSiblings ? "col-4" : "col-6"} couple-box">
+                      <div class="marriage-center"><span class="marriage-tag">Ślub 07.02.1893 · Sonina (akt 3)</span></div>
                       <div class="grid-2">
-                        ${personCard("jan_gorak")}
-                        ${personCard("zofia_wiecek")}
+                        ${personCard("tomasz_gorak", { compact: true })}
+                        ${personCard("katarzyna_jucha", { compact: true })}
                       </div>
                     </div>
-                  </div>
-                ` : `
-                  <div style="display:flex;flex-direction:column;gap:0.85rem;">
-                    <div class="${showInfants ? "grid-4" : "grid-3"}">
-                      ${personCard("julia_gorak", { compact: true })}
-                      ${personCard("robert_gorak", { compact: true })}
-                      ${personCard("zofia_holon", { compact: true })}
-                      ${showInfants ? personCard("gorak_infants", { compact: true }) : ""}
+                    <div data-node="couple-jozef-jozefa" class="${showSiblings ? "col-4" : "col-6"} couple-box">
+                      <div class="marriage-center"><span class="marriage-tag">Ślub 13.01.1909 · Wola Dalsza</span></div>
+                      <div class="grid-2">
+                        ${personCard("jozef_wiecek", { compact: true })}
+                        ${personCard("jozefa_fryn", { compact: true })}
+                      </div>
                     </div>
+                    ${showSiblings ? `<div class="col-2">${personCard("feliks_wiecek", { compact: true })}</div>` : ""}
+                  </div>
+                </div>
+                <div>
+                  <div class="gen-label">Pokolenie III · Dziadkowie (Jan Górak × Zofia Więcek) i rodzeństwo Jana</div>
+                  ${onlyDirect ? `
                     <div class="grid-12">
-                      <div data-node="couple-jan-zofia" class="col-8 start-3 couple-box">
+                      <div data-node="couple-jan-zofia" class="col-6 start-4 couple-box">
                         <div class="marriage-center"><span class="marriage-tag">Ślub 29.04.1937 · Głuchów (akt 3)</span></div>
                         <div class="grid-2">
                           ${personCard("jan_gorak")}
@@ -504,8 +509,26 @@
                         </div>
                       </div>
                     </div>
-                  </div>
-                `}
+                  ` : `
+                    <div style="display:flex;flex-direction:column;gap:1.15rem;">
+                      <div class="${showInfants ? "grid-4" : "grid-3"}">
+                        ${personCard("julia_gorak", { compact: true })}
+                        ${personCard("robert_gorak", { compact: true })}
+                        ${personCard("zofia_holon", { compact: true })}
+                        ${showInfants ? personCard("gorak_infants", { compact: true }) : ""}
+                      </div>
+                      <div class="grid-12">
+                        <div data-node="couple-jan-zofia" class="col-6 start-4 couple-box">
+                          <div class="marriage-center"><span class="marriage-tag">Ślub 29.04.1937 · Głuchów (akt 3)</span></div>
+                          <div class="grid-2">
+                            ${personCard("jan_gorak")}
+                            ${personCard("zofia_wiecek")}
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  `}
+                </div>
               </div>
             </div>
           </div>
@@ -527,21 +550,23 @@
             </div>
             <span class="sub">2 udokumentowane pokolenia</span>
           </div>
-          <div id="canvas-sitkowie" class="tree-canvas narrow">
-            <svg class="connector-svg"></svg>
-            <div class="tree-rows" style="max-width:560px;margin:0 auto;">
-              <div>
-                <div class="gen-label" style="text-align:center;">Pradziadkowie (Łupków)</div>
-                <div data-node="couple-marian-karolina" class="couple-box-soft grid-2">
-                  ${personCard("marian_s")}
-                  ${personCard("karolina_s")}
+          <div class="tree-viewport" data-viewport-for="canvas-sitkowie">
+            <div id="canvas-sitkowie" class="tree-canvas narrow">
+              <svg class="connector-svg"></svg>
+              <div class="tree-rows" style="max-width:560px;margin:0 auto;">
+                <div>
+                  <div class="gen-label" style="display:block;text-align:center;">Pradziadkowie (Łupków)</div>
+                  <div data-node="couple-marian-karolina" class="couple-box-soft grid-2">
+                    ${personCard("marian_s")}
+                    ${personCard("karolina_s")}
+                  </div>
                 </div>
-              </div>
-              <div>
-                <div class="gen-label" style="text-align:center;">Dziadkowie (Rzeszów — Cmentarz Pobitno)</div>
-                <div data-node="couple-wiktor-krystyna" class="couple-box grid-2">
-                  ${personCard("wiktor_s")}
-                  ${personCard("krystyna_s")}
+                <div>
+                  <div class="gen-label" style="display:block;text-align:center;">Dziadkowie (Rzeszów — Cmentarz Pobitno)</div>
+                  <div data-node="couple-wiktor-krystyna" class="couple-box grid-2">
+                    ${personCard("wiktor_s")}
+                    ${personCard("krystyna_s")}
+                  </div>
                 </div>
               </div>
             </div>
@@ -549,6 +574,83 @@
         </section>
       `
     };
+  }
+
+  function wireTreeScrollers(savedScroll) {
+    state.scrollerSyncs = [];
+    document.querySelectorAll(".tree-viewport").forEach(viewport => {
+      const id = viewport.dataset.viewportFor;
+      const bar = document.querySelector(`[data-scroller-for="${id}"]`);
+
+      if (savedScroll && typeof savedScroll[id] === "number") {
+        viewport.scrollLeft = savedScroll[id];
+      }
+
+      // Drag-to-pan na drzewie
+      let isDown = false;
+      let startX = 0;
+      let startScroll = 0;
+      viewport.addEventListener("mousedown", e => {
+        if (e.target.closest("button, a, input")) return;
+        isDown = true;
+        startX = e.pageX;
+        startScroll = viewport.scrollLeft;
+        viewport.classList.add("dragging");
+      });
+      window.addEventListener("mouseup", () => {
+        if (!isDown) return;
+        isDown = false;
+        viewport.classList.remove("dragging");
+      });
+      viewport.addEventListener("mousemove", e => {
+        if (!isDown) return;
+        e.preventDefault();
+        viewport.scrollLeft = startScroll - (e.pageX - startX);
+      });
+
+      if (!bar) return;
+      const slider = bar.querySelector(".tree-scroll-slider");
+      const label = bar.querySelector(".scroll-range-label");
+      const leftBtn = bar.querySelector('[data-scroll-dir="-1"]');
+      const rightBtn = bar.querySelector('[data-scroll-dir="1"]');
+      const centerBtn = bar.querySelector('[data-scroll-center="1"]');
+
+      function syncSliderFromViewport() {
+        const maxScroll = Math.max(0, viewport.scrollWidth - viewport.clientWidth);
+        if (maxScroll <= 4) {
+          slider.disabled = true;
+          slider.value = 0;
+          if (label) label.textContent = "Całe drzewo widoczne";
+          bar.style.opacity = "0.65";
+        } else {
+          slider.disabled = false;
+          slider.max = String(maxScroll);
+          slider.value = String(Math.round(viewport.scrollLeft));
+          const pct = Math.round((viewport.scrollLeft / maxScroll) * 100);
+          if (label) label.textContent = `Przesuń (${pct}%)`;
+          bar.style.opacity = "1";
+        }
+      }
+
+      state.scrollerSyncs.push(syncSliderFromViewport);
+
+      slider.addEventListener("input", () => {
+        viewport.scrollLeft = Number(slider.value);
+      });
+      viewport.addEventListener("scroll", syncSliderFromViewport, { passive: true });
+      leftBtn.addEventListener("click", () => {
+        viewport.scrollBy({ left: -340, behavior: "smooth" });
+      });
+      rightBtn.addEventListener("click", () => {
+        viewport.scrollBy({ left: 340, behavior: "smooth" });
+      });
+      centerBtn.addEventListener("click", () => {
+        const maxScroll = Math.max(0, viewport.scrollWidth - viewport.clientWidth);
+        viewport.scrollTo({ left: Math.round(maxScroll / 2), behavior: "smooth" });
+      });
+
+      requestAnimationFrame(syncSliderFromViewport);
+    });
   }
 
   function renderPersonDetail() {
@@ -647,6 +749,11 @@
   }
 
   function renderTree() {
+    const savedScroll = {};
+    document.querySelectorAll(".tree-viewport").forEach(vp => {
+      if (vp.dataset.viewportFor) savedScroll[vp.dataset.viewportFor] = vp.scrollLeft;
+    });
+
     document.querySelectorAll("[data-branch-tab]").forEach(btn => {
       btn.classList.toggle("active", btn.dataset.branchTab === state.branch);
     });
@@ -668,6 +775,7 @@
     state.activeCanvases = sections.map(s => ({ id: s.id, edges: s.edges }));
     document.getElementById("trees-container").innerHTML = sections.map(s => s.html).join("");
     renderPersonDetail();
+    wireTreeScrollers(savedScroll);
     requestAnimationFrame(drawConnectors);
   }
 
@@ -690,6 +798,14 @@
         <div class="chapter-section">
           <h3>${s.heading}</h3>
           ${s.paragraphs.map(p => `<p>${formatInlineBadges(p)}</p>`).join("")}
+          ${s.history ? `
+            <aside class="history-box">
+              <div class="history-kicker">${s.history.kicker || "Tło historyczne"}</div>
+              <div class="history-title">${s.history.title}</div>
+              ${s.history.paragraphs.map(hp => `<p>${hp}</p>`).join("")}
+              ${s.history.facts ? `<ul class="history-facts">${s.history.facts.map(f => `<li><strong>${f.date}</strong> — ${f.text}</li>`).join("")}</ul>` : ""}
+            </aside>
+          ` : ""}
           ${s.callout ? `<div class="callout sienna">${formatInlineBadges(s.callout)}</div>` : ""}
         </div>
       `).join("")}
@@ -852,7 +968,12 @@
     setView(initialHash || "kronika", { keepScroll: true });
 
     window.addEventListener("resize", () => {
-      if (state.view === "drzewo") requestAnimationFrame(drawConnectors);
+      if (state.view === "drzewo") {
+        requestAnimationFrame(() => {
+          drawConnectors();
+          (state.scrollerSyncs || []).forEach(fn => fn());
+        });
+      }
     });
 
     window.addEventListener("keydown", e => {

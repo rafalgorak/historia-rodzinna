@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kronika Rodzinna — Baranowie, Górakowie, Wytrykowscy, Zakrzewscy i Sitkowie</title>
+  <meta name="description" content="Rodzinna kronika genealogiczna i interaktywne drzewo przodków: Chechły pod Ropczycami, Zwięczyca, Sonina, Wola Dalsza, Okuniew, Dobre, Kobyłka, Wołomin i Łupków." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23152434'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23f6f2ea'%3EK%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#kronika" class="brand" onclick="window.App.setView('kronika'); return false;">
+        <span class="brand-title">Kronika Rodzinna</span>
+        <span class="brand-sub">Od XVIII wieku po współczesność</span>
+      </a>
+      <nav class="main-nav" aria-label="Nawigacja główna">
+        <button type="button" class="nav-btn active" data-view="kronika" onclick="window.App.setView('kronika')">Kronika</button>
+        <button type="button" class="nav-btn" data-view="drzewo" onclick="window.App.setView('drzewo')">Drzewo rodzinne</button>
+        <button type="button" class="nav-btn" data-view="opowiesci" onclick="window.App.setView('opowiesci')">Opowieści gałęzi</button>
+        <button type="button" class="nav-btn" data-view="archiwum" onclick="window.App.setView('archiwum')">Archiwum skanów</button>
+        <button type="button" class="nav-btn" data-view="mogily" onclick="window.App.setView('mogily')">Mogiły i kwerendy</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== WIDOK 1: KRONIKA ==================== -->
+    <div id="view-kronika" class="view-panel active">
+      <section class="hero">
+        <div class="hero-inner">
+          <p class="hero-kicker">Archiwum i drzewo rodzinne · wersja robocza (20.12.2026)</p>
+          <h1>Dwieście lat, cztery regiony, jedna rodzinna historia</h1>
+          <p class="hero-lead">
+            Spisane dla dzieci i rodziny na podstawie aktów metrykalnych, archiwów państwowych i przekazów rodzinnych.
+            Od chłopów pańszczyźnianych w Chechłach pod Ropczycami i XVIII-wiecznej Glinianki, przez Soninę, Wolę Dalszą,
+            Zwięczycę, Okuniew, Wołomin i Łupków aż po powojenne ślady w Wąbrzeźnie i angielskim Coventry.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-light" onclick="window.App.setView('drzewo')">Otwórz interaktywne drzewo</button>
+            <button type="button" class="btn btn-outline-light" onclick="window.App.setView('opowiesci')">Czytaj opowieści gałęzi</button>
+            <button type="button" class="btn btn-outline-light" onclick="window.App.setView('archiwum')">Przeglądaj skany (14)</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="legend-bar" aria-label="Legenda wiarygodności źródeł">
+        <span><strong>Jak czytać oznaczenia w kronice:</strong> oddzielamy fakty z metryk od pamięci rodzinnej i hipotez.</span>
+        <div class="legend-items">
+          <span><span class="badge badge-dok">[dok]</span> dokument / indeks archiwalny</span>
+          <span><span class="badge badge-rodz">[rodz]</span> przekaz rodzinny</span>
+          <span><span class="badge badge-q">[?]</span> hipoteza do weryfikacji</span>
+        </div>
+      </div>
+
+      <section class="section-block">
+        <div class="section-head">
+          <h2>Cztery główne gałęzie</h2>
+          <p>Kliknij gałąź, aby zobaczyć jej drzewo pokoleń lub przeczytać pełny rozdział.</p>
+        </div>
+        <div id="home-branches" class="branch-grid"></div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-head">
+          <h2>Oś czasu odkryć</h2>
+          <p>Dwanaście dat wyznaczających drogę rodziny od końca XVIII wieku do lat powojennych.</p>
+        </div>
+        <div id="home-timeline" class="timeline-list"></div>
+      </section>
+    </div>
+
+    <!-- ==================== WIDOK 2: DRZEWO RODZINNE ==================== -->
+    <div id="view-drzewo" class="view-panel">
+      <div class="section-head" style="margin-top:0;">
+        <h2>Interaktywne drzewo rodzinne</h2>
+        <p>Kliknij dowolną kartę, aby otworzyć metryki, stan grobów i dalsze kroki badawcze.</p>
+      </div>
+
+      <section class="tree-toolbar">
+        <div class="tree-tabs" role="tablist" aria-label="Wybór gałęzi drzewa">
+          <button type="button" class="pill-btn active" data-branch-tab="all" onclick="window.App.setBranch('all')">Wszystkie gałęzie</button>
+          <button type="button" class="pill-btn" data-branch-tab="baranowie" onclick="window.App.setBranch('baranowie')">Baranowie i Mirkowie</button>
+          <button type="button" class="pill-btn" data-branch-tab="wytrykowscy" onclick="window.App.setBranch('wytrykowscy')">Wytrykowscy, Zakrzewscy i Rybakowie</button>
+          <button type="button" class="pill-btn" data-branch-tab="gorakowie" onclick="window.App.setBranch('gorakowie')">Górakowie, Juchowie i Więckowie</button>
+          <button type="button" class="pill-btn" data-branch-tab="sitkowie" onclick="window.App.setBranch('sitkowie')">Sitkowie</button>
+        </div>
+
+        <div class="tree-controls-row">
+          <div class="mode-group">
+            <button type="button" class="pill-btn active" data-mode-btn="all" onclick="window.App.setMode('all')">Wszystkie</button>
+            <button type="button" class="pill-btn" data-mode-btn="direct" onclick="window.App.setMode('direct')">Linie główne</button>
+            <button type="button" class="pill-btn" data-mode-btn="graves" onclick="window.App.setMode('graves')">Groby</button>
+            <button type="button" class="pill-btn" data-mode-btn="gaps" onclick="window.App.setMode('gaps')">Zagadki [?]</button>
+          </div>
+          <input
+            id="tree-search"
+            type="search"
+            class="search-input"
+            placeholder="Szukaj nazwiska, wsi, roku..."
+            oninput="window.App.onSearch(this.value)"
+          />
+        </div>
+
+        <div class="toggles-row">
+          <label><input id="chk-siblings" type="checkbox" checked onchange="window.App.renderTree()" /> Rodzeństwo boczne</label>
+          <label><input id="chk-prev" type="checkbox" checked onchange="window.App.renderTree()" /> Poprzednie żony Stanisława Wytrykowskiego (1902, 1910)</label>
+          <label><input id="chk-infants" type="checkbox" checked onchange="window.App.renderTree()" /> Dzieci Góraków zmarłe w dzieciństwie (6)</label>
+        </div>
+      </section>
+
+      <div class="tree-workspace">
+        <div id="trees-container" class="tree-sections"></div>
+        <aside class="detail-panel" aria-label="Szczegóły wybranej osoby">
+          <div id="detail-content"></div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- ==================== WIDOK 3: OPOWIEŚCI GAŁĘZI ==================== -->
+    <div id="view-opowiesci" class="view-panel">
+      <div class="section-head" style="margin-top:0;">
+        <h2>Opowieści poszczególnych gałęzi</h2>
+        <p>Narracyjne rozdziały przygotowane do czytania w gronie rodzinnym.</p>
+      </div>
+      <div class="chapter-layout">
+        <nav id="chapter-nav" class="chapter-nav" aria-label="Rozdziały kroniki"></nav>
+        <article id="chapter-article" class="chapter-article"></article>
+      </div>
+    </div>
+
+    <!-- ==================== WIDOK 4: ARCHIWUM SKANÓW ==================== -->
+    <div id="view-archiwum" class="view-panel">
+      <div class="section-head" style="margin-top:0;">
+        <h2>Archiwum dokumentów i skanów metrykalnych</h2>
+        <p>Opracowania PDF oraz 14 odczytanych aktów (kliknij skan, aby powiększyć i przeczytać opis).</p>
+      </div>
+
+      <div id="docs-row" class="docs-row"></div>
+
+      <div class="gallery-filters" role="group" aria-label="Filtr skanów według regionu">
+        <button type="button" class="pill-btn active" data-scan-filter="all" onclick="window.App.setScanFilter('all')">Wszystkie skany (14)</button>
+        <button type="button" class="pill-btn" data-scan-filter="mazowsze" onclick="window.App.setScanFilter('mazowsze')">Mazowsze — Okuniew i Kobyłka (6)</button>
+        <button type="button" class="pill-btn" data-scan-filter="zwieczyca" onclick="window.App.setScanFilter('zwieczyca')">Zwięczyca — Rzeszów-Fara (4)</button>
+        <button type="button" class="pill-btn" data-scan-filter="lancut" onclick="window.App.setScanFilter('lancut')">Łańcut-Fara — Sonina i Głuchów (4)</button>
+      </div>
+
+      <div id="scans-grid" class="gallery-grid"></div>
+    </div>
+
+    <!-- ==================== WIDOK 5: MOGIŁY I KWERENDY ==================== -->
+    <div id="view-mogily" class="view-panel">
+      <div class="section-head" style="margin-top:0;">
+        <h2>Mogiły rodzinne i dalsze kwerendy</h2>
+        <p>Zestawienie potwierdzonych grobów, tropów cmentarnych oraz dokumentów wymagających kontaktu z archiwami i USC.</p>
+      </div>
+
+      <div class="two-col">
+        <section class="panel-card">
+          <h3>Potwierdzone groby i mocne tropy</h3>
+          <h4 style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--sage);margin:0 0 0.65rem;">Potwierdzone lokalizacje</h4>
+          <ul id="graves-confirmed" class="record-list" style="margin-bottom:1.4rem;"></ul>
+          <h4 style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--ochre);margin:0 0 0.65rem;">Tropy cmentarne do potwierdzenia</h4>
+          <ul id="graves-leads" class="record-list"></ul>
+        </section>
+
+        <section class="panel-card">
+          <h3>Kolejka kwerend poza internetem</h3>
+          <ul id="offline-queue" class="record-list"></ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Kronika Rodzinna · wersja robocza (stan na 20 grudnia 2026)</span>
+      <span>Wyłącznie przodkowie historyczni — prywatność osób żyjących zachowana.</span>
+    </div>
+  </footer>
+
+  <!-- Modal szczegółów osoby (ekrany mobilne) -->
+  <div id="mobile-person-modal" class="modal-backdrop" onclick="if(event.target===this) window.App.closePersonModal()">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <span style="font-size:0.82rem;font-weight:600;color:var(--ink-muted);">Szczegóły osoby</span>
+        <button type="button" class="pill-btn" onclick="window.App.closePersonModal()">Zamknij</button>
+      </div>
+      <div id="mobile-person-content" style="margin-top:0.85rem;"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox skanów metrykalnych -->
+  <div id="lightbox-modal" class="modal-backdrop" onclick="if(event.target===this) window.App.closeLightbox()">
+    <div class="lightbox-box">
+      <div id="lightbox-stage" class="lightbox-stage" onclick="window.App.toggleZoom()" title="Kliknij, aby powiększyć lub pomniejszyć">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-info">
+        <div class="modal-header">
+          <span id="lightbox-counter" style="font-size:0.82rem;color:var(--ink-muted);font-weight:600;"></span>
+          <div style="display:flex;gap:0.35rem;">
+            <button type="button" class="pill-btn" onclick="window.App.stepLightbox(-1)" aria-label="Poprzedni skan">&larr;</button>
+            <button type="button" class="pill-btn" onclick="window.App.stepLightbox(1)" aria-label="Następny skan">&rarr;</button>
+            <button type="button" class="pill-btn" onclick="window.App.closeLightbox()">Zamknij</button>
+          </div>
+        </div>
+        <div>
+          <div id="lightbox-region" class="scan-region"></div>
+          <h3 id="lightbox-title" style="font-family:var(--font-serif);font-size:1.3rem;margin:0.25rem 0 0.5rem;color:var(--navy-deep);"></h3>
+          <p id="lightbox-summary" style="font-size:0.92rem;color:var(--ink);margin:0 0 0.75rem;"></p>
+          <p id="lightbox-details" style="font-size:0.86rem;color:var(--ink-soft);margin:0;"></p>
+        </div>
+        <div style="margin-top:auto;padding-top:0.85rem;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:0.5rem;">
+          <button type="button" class="btn btn-secondary" onclick="window.App.toggleZoom()">Powiększ / dopasuj</button>
+          <a id="lightbox-download" class="btn btn-primary" href="#" target="_blank" rel="noopener">Otwórz oryginał</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

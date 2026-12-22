@@ -15,7 +15,8 @@
     chapter: "baranowie",
     scanFilter: "all",
     activeScanId: null,
-    activeCanvases: []
+    activeCanvases: [],
+    treeZoom: {}
   };
 
   /* -------------------- Pomocnicze -------------------- */
@@ -146,13 +147,22 @@
   function scrollerBarHtml(canvasId) {
     return `
       <div class="tree-scroller-bar" data-scroller-for="${canvasId}">
-        <button type="button" class="scroll-step-btn" data-scroll-dir="-1" title="Przesuń w lewo">&larr; Lewo</button>
-        <div class="scroll-range-wrap">
-          <span class="scroll-range-label">Przesuń drzewo:</span>
-          <input type="range" class="tree-scroll-slider" min="0" max="100" value="0" aria-label="Przewijanie poziome drzewa" />
+        <div class="scroller-pan-group">
+          <button type="button" class="scroll-step-btn" data-scroll-dir="-1" title="Przesuń w lewo" aria-label="Przesuń w lewo">&larr;</button>
+          <div class="scroll-range-wrap">
+            <span class="scroll-range-label">Przesuń:</span>
+            <input type="range" class="tree-scroll-slider" min="0" max="100" value="0" aria-label="Przewijanie poziome drzewa" />
+          </div>
+          <button type="button" class="scroll-step-btn" data-scroll-center="1" title="Wyśrodkuj drzewo">Środek</button>
+          <button type="button" class="scroll-step-btn" data-scroll-dir="1" title="Przesuń w prawo" aria-label="Przesuń w prawo">&rarr;</button>
         </div>
-        <button type="button" class="scroll-step-btn" data-scroll-center="1" title="Wyśrodkuj drzewo">Środek</button>
-        <button type="button" class="scroll-step-btn" data-scroll-dir="1" title="Przesuń w prawo">Prawo &rarr;</button>
+        <div class="scroller-divider" aria-hidden="true"></div>
+        <div class="scroller-zoom-group" role="group" aria-label="Powiększenie drzewa">
+          <button type="button" class="zoom-btn" data-zoom-delta="-0.1" title="Pomniejsz drzewo (−)" aria-label="Pomniejsz drzewo">&minus;</button>
+          <button type="button" class="zoom-readout-btn" data-zoom-reset="1" title="Przywróć 100%">100%</button>
+          <button type="button" class="zoom-btn" data-zoom-delta="0.1" title="Powiększ drzewo (+)" aria-label="Powiększ drzewo">+</button>
+          <button type="button" class="scroll-step-btn" data-zoom-fit="1" title="Dopasuj całe drzewo do szerokości okna">Dopasuj</button>
+        </div>
       </div>
     `;
   }
@@ -188,7 +198,8 @@
           </div>
           ${scrollerBarHtml("canvas-baranowie")}
           <div class="tree-viewport" data-viewport-for="canvas-baranowie">
-            <div id="canvas-baranowie" class="tree-canvas">
+            <div class="tree-zoom-stage">
+              <div id="canvas-baranowie" class="tree-canvas">
               <svg class="connector-svg"></svg>
               <div class="tree-rows">
                 <div>
@@ -276,6 +287,7 @@
                 </div>
               </div>
             </div>
+            </div>
           </div>
         </section>
       `
@@ -322,7 +334,8 @@
           </div>
           ${scrollerBarHtml("canvas-wytrykowscy")}
           <div class="tree-viewport" data-viewport-for="canvas-wytrykowscy">
-            <div id="canvas-wytrykowscy" class="tree-canvas wide">
+            <div class="tree-zoom-stage">
+              <div id="canvas-wytrykowscy" class="tree-canvas wide">
               <svg class="connector-svg"></svg>
               <div class="tree-rows">
                 <div>
@@ -418,6 +431,7 @@
                 </div>
               </div>
             </div>
+            </div>
           </div>
         </section>
       `
@@ -458,7 +472,8 @@
           </div>
           ${scrollerBarHtml("canvas-gorakowie")}
           <div class="tree-viewport" data-viewport-for="canvas-gorakowie">
-            <div id="canvas-gorakowie" class="tree-canvas extra-wide">
+            <div class="tree-zoom-stage">
+              <div id="canvas-gorakowie" class="tree-canvas extra-wide">
               <svg class="connector-svg"></svg>
               <div class="tree-rows">
                 <div>
@@ -531,6 +546,7 @@
                 </div>
               </div>
             </div>
+            </div>
           </div>
         </section>
       `
@@ -550,22 +566,25 @@
             </div>
             <span class="sub">2 udokumentowane pokolenia</span>
           </div>
+          ${scrollerBarHtml("canvas-sitkowie")}
           <div class="tree-viewport" data-viewport-for="canvas-sitkowie">
-            <div id="canvas-sitkowie" class="tree-canvas narrow">
-              <svg class="connector-svg"></svg>
-              <div class="tree-rows" style="max-width:560px;margin:0 auto;">
-                <div>
-                  <div class="gen-label" style="display:block;text-align:center;">Pradziadkowie (Łupków)</div>
-                  <div data-node="couple-marian-karolina" class="couple-box-soft grid-2">
-                    ${personCard("marian_s")}
-                    ${personCard("karolina_s")}
+            <div class="tree-zoom-stage">
+              <div id="canvas-sitkowie" class="tree-canvas narrow">
+                <svg class="connector-svg"></svg>
+                <div class="tree-rows" style="max-width:560px;margin:0 auto;">
+                  <div>
+                    <div class="gen-label" style="display:block;text-align:center;">Pradziadkowie (Łupków)</div>
+                    <div data-node="couple-marian-karolina" class="couple-box-soft grid-2">
+                      ${personCard("marian_s")}
+                      ${personCard("karolina_s")}
+                    </div>
                   </div>
-                </div>
-                <div>
-                  <div class="gen-label" style="display:block;text-align:center;">Dziadkowie (Rzeszów — Cmentarz Pobitno)</div>
-                  <div data-node="couple-wiktor-krystyna" class="couple-box grid-2">
-                    ${personCard("wiktor_s")}
-                    ${personCard("krystyna_s")}
+                  <div>
+                    <div class="gen-label" style="display:block;text-align:center;">Dziadkowie (Rzeszów — Cmentarz Pobitno)</div>
+                    <div data-node="couple-wiktor-krystyna" class="couple-box grid-2">
+                      ${personCard("wiktor_s")}
+                      ${personCard("krystyna_s")}
+                    </div>
                   </div>
                 </div>
               </div>
@@ -577,14 +596,19 @@
   }
 
   function wireTreeScrollers(savedScroll) {
+    const MIN_ZOOM = 0.45;
+    const MAX_ZOOM = 1.5;
+
+    function clampZoom(z) {
+      return Math.round(Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, z)) * 100) / 100;
+    }
+
     state.scrollerSyncs = [];
     document.querySelectorAll(".tree-viewport").forEach(viewport => {
       const id = viewport.dataset.viewportFor;
       const bar = document.querySelector(`[data-scroller-for="${id}"]`);
-
-      if (savedScroll && typeof savedScroll[id] === "number") {
-        viewport.scrollLeft = savedScroll[id];
-      }
+      const stage = viewport.querySelector(".tree-zoom-stage");
+      const canvas = document.getElementById(id);
 
       // Drag-to-pan na drzewie
       let isDown = false;
@@ -608,48 +632,138 @@
         viewport.scrollLeft = startScroll - (e.pageX - startX);
       });
 
-      if (!bar) return;
+      if (!bar || !stage || !canvas) return;
       const slider = bar.querySelector(".tree-scroll-slider");
       const label = bar.querySelector(".scroll-range-label");
       const leftBtn = bar.querySelector('[data-scroll-dir="-1"]');
       const rightBtn = bar.querySelector('[data-scroll-dir="1"]');
       const centerBtn = bar.querySelector('[data-scroll-center="1"]');
+      const zoomOutBtn = bar.querySelector('[data-zoom-delta="-0.1"]');
+      const zoomInBtn = bar.querySelector('[data-zoom-delta="0.1"]');
+      const zoomResetBtn = bar.querySelector('[data-zoom-reset="1"]');
+      const zoomFitBtn = bar.querySelector('[data-zoom-fit="1"]');
+
+      function syncStageDimensions(zoom) {
+        const baseW = canvas.offsetWidth;
+        const baseH = canvas.offsetHeight;
+        if (baseW > 0 && baseH > 0) {
+          stage.style.width = `${Math.ceil(baseW * zoom)}px`;
+          stage.style.height = `${Math.ceil(baseH * zoom)}px`;
+        }
+      }
 
       function syncSliderFromViewport() {
         const maxScroll = Math.max(0, viewport.scrollWidth - viewport.clientWidth);
-        if (maxScroll <= 4) {
-          slider.disabled = true;
+        const canScroll = maxScroll > 4;
+        slider.disabled = !canScroll;
+        if (leftBtn) leftBtn.disabled = !canScroll;
+        if (rightBtn) rightBtn.disabled = !canScroll;
+        if (centerBtn) centerBtn.disabled = !canScroll;
+
+        if (!canScroll) {
           slider.value = 0;
-          if (label) label.textContent = "Całe drzewo widoczne";
-          bar.style.opacity = "0.65";
+          if (label) label.textContent = "Całe drzewo";
         } else {
-          slider.disabled = false;
           slider.max = String(maxScroll);
           slider.value = String(Math.round(viewport.scrollLeft));
           const pct = Math.round((viewport.scrollLeft / maxScroll) * 100);
           if (label) label.textContent = `Przesuń (${pct}%)`;
-          bar.style.opacity = "1";
         }
       }
 
-      state.scrollerSyncs.push(syncSliderFromViewport);
+      function applyZoom(targetZoom, opts = {}) {
+        const oldZoom = state.treeZoom[id] || 1;
+        const nextZoom = clampZoom(targetZoom);
+        const keepCenter = opts.keepCenter !== false && Math.abs(nextZoom - oldZoom) > 0.001;
+        const logicalCenterX = keepCenter
+          ? (viewport.scrollLeft + viewport.clientWidth / 2) / oldZoom
+          : 0;
+
+        state.treeZoom[id] = nextZoom;
+        canvas.dataset.zoom = String(nextZoom);
+        canvas.style.transform = nextZoom === 1 ? "" : `scale(${nextZoom})`;
+        syncStageDimensions(nextZoom);
+
+        if (keepCenter) {
+          const maxScrollAfter = Math.max(0, viewport.scrollWidth - viewport.clientWidth);
+          viewport.scrollLeft = Math.min(
+            maxScrollAfter,
+            Math.max(0, Math.round(logicalCenterX * nextZoom - viewport.clientWidth / 2))
+          );
+        }
+
+        if (zoomResetBtn) zoomResetBtn.textContent = `${Math.round(nextZoom * 100)}%`;
+        if (zoomOutBtn) zoomOutBtn.disabled = nextZoom <= MIN_ZOOM + 0.001;
+        if (zoomInBtn) zoomInBtn.disabled = nextZoom >= MAX_ZOOM - 0.001;
+
+        syncSliderFromViewport();
+      }
+
+      state.scrollerSyncs.push(() => {
+        const currentZoom = state.treeZoom[id] || 1;
+        syncStageDimensions(currentZoom);
+        syncSliderFromViewport();
+      });
 
       slider.addEventListener("input", () => {
         viewport.scrollLeft = Number(slider.value);
       });
       viewport.addEventListener("scroll", syncSliderFromViewport, { passive: true });
       leftBtn.addEventListener("click", () => {
-        viewport.scrollBy({ left: -340, behavior: "smooth" });
+        viewport.scrollBy({ left: -320, behavior: "smooth" });
       });
       rightBtn.addEventListener("click", () => {
-        viewport.scrollBy({ left: 340, behavior: "smooth" });
+        viewport.scrollBy({ left: 320, behavior: "smooth" });
       });
       centerBtn.addEventListener("click", () => {
         const maxScroll = Math.max(0, viewport.scrollWidth - viewport.clientWidth);
         viewport.scrollTo({ left: Math.round(maxScroll / 2), behavior: "smooth" });
       });
 
-      requestAnimationFrame(syncSliderFromViewport);
+      if (zoomOutBtn) {
+        zoomOutBtn.addEventListener("click", () => {
+          applyZoom((state.treeZoom[id] || 1) - 0.1);
+        });
+      }
+      if (zoomInBtn) {
+        zoomInBtn.addEventListener("click", () => {
+          applyZoom((state.treeZoom[id] || 1) + 0.1);
+        });
+      }
+      if (zoomResetBtn) {
+        zoomResetBtn.addEventListener("click", () => {
+          applyZoom(1);
+        });
+      }
+      if (zoomFitBtn) {
+        zoomFitBtn.addEventListener("click", () => {
+          const availW = Math.max(240, viewport.clientWidth - 8);
+          const baseW = canvas.offsetWidth || 1140;
+          const fitZ = clampZoom(Math.min(1, Math.floor((availW / baseW) * 100) / 100));
+          applyZoom(fitZ, { keepCenter: false });
+          viewport.scrollLeft = 0;
+          syncSliderFromViewport();
+        });
+      }
+
+      // Ctrl/Cmd + kółko myszy lub gest szczypania na gładziku do zoomu
+      viewport.addEventListener("wheel", e => {
+        if (!e.ctrlKey && !e.metaKey) return;
+        e.preventDefault();
+        const delta = e.deltaY < 0 ? 0.1 : -0.1;
+        applyZoom((state.treeZoom[id] || 1) + delta);
+      }, { passive: false });
+
+      const initialZoom = state.treeZoom[id] || 1;
+      applyZoom(initialZoom, { keepCenter: false });
+      if (savedScroll && typeof savedScroll[id] === "number") {
+        viewport.scrollLeft = savedScroll[id];
+      }
+
+      requestAnimationFrame(() => {
+        syncStageDimensions(state.treeZoom[id] || 1);
+        syncSliderFromViewport();
+      });
     });
   }
 
@@ -695,12 +809,15 @@
       const svg = canvas.querySelector("svg.connector-svg");
       if (!svg) return;
 
-      const cRect = canvas.getBoundingClientRect();
-      if (cRect.width === 0) return;
+      const zoom = parseFloat(canvas.dataset.zoom || "1") || 1;
+      const baseW = canvas.offsetWidth;
+      const baseH = canvas.offsetHeight;
+      if (baseW === 0) return;
 
-      svg.setAttribute("width", Math.ceil(cRect.width));
-      svg.setAttribute("height", Math.ceil(cRect.height));
-      svg.setAttribute("viewBox", `0 0 ${Math.ceil(cRect.width)} ${Math.ceil(cRect.height)}`);
+      const cRect = canvas.getBoundingClientRect();
+      svg.setAttribute("width", Math.ceil(baseW));
+      svg.setAttribute("height", Math.ceil(baseH));
+      svg.setAttribute("viewBox", `0 0 ${Math.ceil(baseW)} ${Math.ceil(baseH)}`);
 
       const parts = [];
       edges.forEach(edge => {
@@ -710,10 +827,10 @@
 
         const f = fromEl.getBoundingClientRect();
         const t = toEl.getBoundingClientRect();
-        const x1 = f.left + f.width / 2 - cRect.left;
-        const y1 = f.bottom - cRect.top;
-        const x2 = t.left + t.width / 2 - cRect.left;
-        const y2 = t.top - cRect.top;
+        const x1 = (f.left + f.width / 2 - cRect.left) / zoom;
+        const y1 = (f.bottom - cRect.top) / zoom;
+        const x2 = (t.left + t.width / 2 - cRect.left) / zoom;
+        const y2 = (t.top - cRect.top) / zoom;
 
         let d = "";
         if (y2 > y1 + 4) {
@@ -726,10 +843,10 @@
             d = `M ${x1} ${y1} L ${x1} ${midY - r} Q ${x1} ${midY} ${x1 + dir * r} ${midY} L ${x2 - dir * r} ${midY} Q ${x2} ${midY} ${x2} ${midY + r} L ${x2} ${y2}`;
           }
         } else {
-          const sx = f.right - cRect.left;
-          const sy = f.top + f.height / 2 - cRect.top;
-          const ex = t.left - cRect.left;
-          const ey = t.top + t.height / 2 - cRect.top;
+          const sx = (f.right - cRect.left) / zoom;
+          const sy = (f.top + f.height / 2 - cRect.top) / zoom;
+          const ex = (t.left - cRect.left) / zoom;
+          const ey = (t.top + t.height / 2 - cRect.top) / zoom;
           d = `M ${sx} ${sy} L ${ex} ${ey}`;
         }
 
@@ -737,10 +854,11 @@
         const sw = edge.strong ? 2 : 1.4;
         const op = edge.strong ? 0.72 : 0.45;
         const dash = edge.dashed ? 'stroke-dasharray="4 4"' : "";
+        const cy = y2 > y1 + 4 ? y2 - 1 : (t.top + t.height / 2 - cRect.top) / zoom;
 
         parts.push(
           `<path d="${d}" fill="none" stroke="${stroke}" stroke-width="${sw}" stroke-opacity="${op}" stroke-linecap="round" ${dash} />`,
-          `<circle cx="${x2}" cy="${y2 > y1 + 4 ? y2 - 1 : (t.top + t.height / 2 - cRect.top)}" r="${edge.strong ? 3 : 2.4}" fill="${stroke}" fill-opacity="${op}" />`
+          `<circle cx="${x2}" cy="${cy}" r="${edge.strong ? 3 : 2.4}" fill="${stroke}" fill-opacity="${op}" />`
         );
       });
 

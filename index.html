@@ -33,17 +33,17 @@
     <div id="view-kronika" class="view-panel active">
       <section class="hero">
         <div class="hero-inner">
-          <p class="hero-kicker">Archiwum i drzewo rodzinne · wersja robocza (20.12.2026)</p>
-          <h1>Dwieście lat, cztery regiony, jedna rodzinna historia</h1>
+          <p class="hero-kicker">Archiwum i drzewo rodzinne · wersja robocza (23.12.2026)</p>
+          <h1>Dwieście pięćdziesiąt lat, cztery regiony, jedna rodzinna historia</h1>
           <p class="hero-lead">
             Spisane dla dzieci i rodziny na podstawie aktów metrykalnych, archiwów państwowych i przekazów rodzinnych.
-            Od chłopów pańszczyźnianych w Chechłach pod Ropczycami i XVIII-wiecznej Glinianki, przez Soninę, Wolę Dalszą,
-            Zwięczycę, Okuniew, Wołomin i Łupków aż po powojenne ślady w Wąbrzeźnie i angielskim Coventry.
+            Od zagrodników Raków i dworu w Zwięczycy (od 1768 r.), Chechłów pod Ropczycami i XVIII-wiecznej Glinianki, przez Soninę, Wolę Dalszą,
+            Okuniew, Wołomin i Łupków aż po powojenne ślady w Warszawie, Wąbrzeźnie i angielskim Coventry.
           </p>
           <div class="hero-actions">
             <button type="button" class="btn btn-light" onclick="window.App.setView('drzewo')">Otwórz interaktywne drzewo</button>
             <button type="button" class="btn btn-outline-light" onclick="window.App.setView('opowiesci')">Czytaj opowieści gałęzi</button>
-            <button type="button" class="btn btn-outline-light" onclick="window.App.setView('archiwum')">Przeglądaj skany (14)</button>
+            <button type="button" class="btn btn-outline-light" onclick="window.App.setView('archiwum')">Przeglądaj skany (22)</button>
           </div>
         </div>
       </section>
@@ -68,7 +68,7 @@
       <section class="section-block">
         <div class="section-head">
           <h2>Oś czasu odkryć</h2>
-          <p>Dwanaście dat wyznaczających drogę rodziny od końca XVIII wieku do lat powojennych.</p>
+          <p>Kluczowe daty wyznaczające drogę rodziny od końca XVIII wieku do lat powojennych.</p>
         </div>
         <div id="home-timeline" class="timeline-list"></div>
       </section>
@@ -84,7 +84,7 @@
       <section class="tree-toolbar">
         <div class="tree-tabs" role="tablist" aria-label="Wybór gałęzi drzewa">
           <button type="button" class="pill-btn active" data-branch-tab="all" onclick="window.App.setBranch('all')">Wszystkie gałęzie</button>
-          <button type="button" class="pill-btn" data-branch-tab="baranowie" onclick="window.App.setBranch('baranowie')">Baranowie i Mirkowie</button>
+          <button type="button" class="pill-btn" data-branch-tab="baranowie" onclick="window.App.setBranch('baranowie')">Baranowie, Mirkowie i Rakowie</button>
           <button type="button" class="pill-btn" data-branch-tab="wytrykowscy" onclick="window.App.setBranch('wytrykowscy')">Wytrykowscy, Zakrzewscy i Rybakowie</button>
           <button type="button" class="pill-btn" data-branch-tab="gorakowie" onclick="window.App.setBranch('gorakowie')">Górakowie, Juchowie i Więckowie</button>
           <button type="button" class="pill-btn" data-branch-tab="sitkowie" onclick="window.App.setBranch('sitkowie')">Sitkowie</button>
@@ -137,15 +137,15 @@
     <div id="view-archiwum" class="view-panel">
       <div class="section-head" style="margin-top:0;">
         <h2>Archiwum dokumentów i skanów metrykalnych</h2>
-        <p>Opracowania PDF oraz 14 odczytanych aktów (kliknij skan, aby powiększyć i przeczytać opis).</p>
+        <p>Opracowania PDF oraz 22 odczytane akty (kliknij skan, aby powiększyć i przeczytać opis).</p>
       </div>
 
       <div id="docs-row" class="docs-row"></div>
 
       <div class="gallery-filters" role="group" aria-label="Filtr skanów według regionu">
-        <button type="button" class="pill-btn active" data-scan-filter="all" onclick="window.App.setScanFilter('all')">Wszystkie skany (14)</button>
+        <button type="button" class="pill-btn active" data-scan-filter="all" onclick="window.App.setScanFilter('all')">Wszystkie skany (22)</button>
         <button type="button" class="pill-btn" data-scan-filter="mazowsze" onclick="window.App.setScanFilter('mazowsze')">Mazowsze — Okuniew i Kobyłka (6)</button>
-        <button type="button" class="pill-btn" data-scan-filter="zwieczyca" onclick="window.App.setScanFilter('zwieczyca')">Zwięczyca — Rzeszów-Fara (4)</button>
+        <button type="button" class="pill-btn" data-scan-filter="zwieczyca" onclick="window.App.setScanFilter('zwieczyca')">Zwięczyca — Rzeszów-Fara (12)</button>
         <button type="button" class="pill-btn" data-scan-filter="lancut" onclick="window.App.setScanFilter('lancut')">Łańcut-Fara — Sonina i Głuchów (4)</button>
       </div>
 
@@ -178,7 +178,7 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <span>Kronika Rodzinna · wersja robocza (stan na 20 grudnia 2026)</span>
+      <span>Kronika Rodzinna · wersja robocza (stan na 23 grudnia 2026)</span>
       <span>Wyłącznie przodkowie historyczni — prywatność osób żyjących zachowana.</span>
     </div>
   </footer>

@@ -170,9 +170,14 @@
   function buildBaranowieTree(showSiblings, onlyDirect) {
     const edges = [
       { from: "couple-jan-malgorzata", to: "mateusz_baran", strong: true },
-      ...(showSiblings ? [{ from: "couple-jan-malgorzata", to: "sib_baran_1", strong: false }] : []),
       { from: "jan_gora", to: "marianna_gora", strong: true },
+      { from: "piotr_katarzyna_mirek", to: "antoni_mirek", strong: true },
+      { from: "bartlomiej_pirog_kuk", to: "maria_pirog_mirek", strong: true },
+      { from: "andrzej_rak_barbara_gwizdak", to: "stefan_rak", strong: true },
+      { from: "katarzyna_michalska", to: "maria_michalska_rak", strong: true },
       { from: "couple-mateusz-marianna", to: "marianna_baran", strong: true },
+      { from: "couple-antoni-maria", to: "stanislaw_mirek", strong: true },
+      { from: "couple-stefan-maria", to: "agnieszka_rak", strong: true },
       { from: "marianna_baran", to: "marcin_baran", strong: true },
       { from: "couple-stanislaw-agnieszka", to: "jadwiga_mirek", strong: true },
       ...(showSiblings ? [{ from: "couple-stanislaw-agnieszka", to: "sib_mirkowie", strong: false }] : []),
@@ -191,46 +196,69 @@
         <section class="tree-section-card">
           <div class="tree-section-head">
             <div>
-              <h3>1. Baranowie, Górowie i Mirkowie</h3>
-              <div class="sub">Chechły / Ropczyce &rarr; Zwięczyca nr 173 (par. Rzeszów-Fara) &rarr; Wąbrzeźno</div>
+              <h3>1. Baranowie, Górowie, Mirkowie i Rakowie</h3>
+              <div class="sub">Chechły / Ropczyce &middot; Zwięczyca (dwór nr 1, domy 56 i 173) &rarr; Warszawa (1947) &rarr; Wąbrzeźno</div>
             </div>
-            <span class="sub">5 pokoleń (od ok. 1795)</span>
+            <span class="sub">5 pokoleń [dok] (od 1768 r.)</span>
           </div>
           ${scrollerBarHtml("canvas-baranowie")}
           <div class="tree-viewport" data-viewport-for="canvas-baranowie">
             <div class="tree-zoom-stage">
-              <div id="canvas-baranowie" class="tree-canvas">
+              <div id="canvas-baranowie" class="tree-canvas extra-wide">
               <svg class="connector-svg"></svg>
               <div class="tree-rows">
                 <div>
-                  <div class="gen-label">Pokolenie I · 4×pradziadkowie (Chechły, par. Ropczyce, ok. 1795)</div>
-                  <div class="grid-12">
-                    <div data-node="couple-jan-malgorzata" class="col-7 couple-box-soft grid-2">
+                  <div class="gen-label">Pokolenie I · 4×pradziadkowie (XVIII w. – pocz. XIX w., Chechły i Zwięczyca)</div>
+                  <div style="display:grid;grid-template-columns:428px repeat(5, minmax(0, 1fr));gap:0.75rem;align-items:start;">
+                    <div data-node="couple-jan-malgorzata" class="couple-box-soft grid-2">
                       ${personCard("jan_baran_st", { compact: true })}
                       ${personCard("malgorzata_plezia", { compact: true })}
                     </div>
-                    <div class="col-5">${personCard("jan_gora", { compact: true })}</div>
+                    <div>${personCard("jan_gora", { compact: true })}</div>
+                    <div>${personCard("piotr_katarzyna_mirek", { compact: true })}</div>
+                    <div>${personCard("bartlomiej_pirog_kuk", { compact: true })}</div>
+                    <div>${personCard("andrzej_rak_barbara_gwizdak", { compact: true })}</div>
+                    <div>${personCard("katarzyna_michalska", { compact: true })}</div>
                   </div>
                 </div>
                 <div>
-                  <div class="gen-label">Pokolenie II · 3×pradziadkowie (Chechły, rabacja 1846, uwłaszczenie 1848)</div>
+                  <div class="gen-label">Pokolenie II · 3×pradziadkowie (Chechły oraz dwór nr 1 i wieś Zwięczyca)</div>
                   <div class="grid-12">
-                    ${showSiblings ? `<div class="col-4">${personCard("sib_baran_1", { compact: true })}</div>` : ""}
-                    <div data-node="couple-mateusz-marianna" class="${showSiblings ? "col-8" : "col-8 start-3"} couple-box">
+                    <div data-node="couple-mateusz-marianna" class="col-4 couple-box">
                       <div class="marriage-center"><span class="marriage-tag">Ślub 09.02.1836 · Chechły</span></div>
                       <div class="grid-2">
                         ${personCard("mateusz_baran", { compact: true })}
                         ${personCard("marianna_gora", { compact: true })}
                       </div>
                     </div>
+                    <div data-node="couple-antoni-maria" class="col-4 couple-box">
+                      <div class="marriage-center"><span class="marriage-tag">Ślub 20.11.1837 · Zwięczyca, dwór nr 1</span></div>
+                      <div class="grid-2">
+                        ${personCard("antoni_mirek", { compact: true })}
+                        ${personCard("maria_pirog_mirek", { compact: true })}
+                      </div>
+                    </div>
+                    <div data-node="couple-stefan-maria" class="col-4 couple-box">
+                      <div class="marriage-center"><span class="marriage-tag">2. ślub 20.11.1848 · Zwięczyca nr 56</span></div>
+                      <div class="grid-2">
+                        ${personCard("stefan_rak", { compact: true })}
+                        ${personCard("maria_michalska_rak", { compact: true })}
+                      </div>
+                    </div>
                   </div>
+                  ${showSiblings ? `
+                    <div class="prev-marriages-box">
+                      <div class="gen-label" style="margin-bottom:0.45rem;">Linia boczna w Pokoleniu II (Chechły, synowie Jana i Małgorzaty)</div>
+                      <div style="max-width:440px;">${personCard("sib_baran_1", { compact: true })}</div>
+                    </div>
+                  ` : ""}
                 </div>
                 <div>
-                  <div class="gen-label">Pokolenie III · Prapradziadkowie (Ropczyce/Rzeszów oraz Mirkowie ze Zwięczycy 173)</div>
+                  <div class="gen-label">Pokolenie III · Prapradziadkowie (Ropczyce/Rzeszów oraz Mirkowie ze Zwięczycy nr 173)</div>
                   <div class="grid-12">
-                    <div class="col-5">${personCard("marianna_baran")}</div>
-                    <div data-node="couple-stanislaw-agnieszka" class="col-7 couple-box-soft">
-                      <div class="marriage-center"><span class="marriage-tag">Dom Mirków · Zwięczyca nr 173</span></div>
+                    <div class="col-4">${personCard("marianna_baran")}</div>
+                    <div data-node="couple-stanislaw-agnieszka" class="col-8 couple-box">
+                      <div class="marriage-center"><span class="marriage-tag">Ślub 15.10.1866 · Zwięczyca (dom 9 &rarr; 173 · 10 dzieci)</span></div>
                       <div class="grid-2">
                         ${personCard("stanislaw_mirek", { compact: true })}
                         ${personCard("agnieszka_rak", { compact: true })}
@@ -242,7 +270,7 @@
                   <div class="gen-label">Pokolenie IV · Pradziadkowie (Zwięczyca nr 173)</div>
                   <div class="grid-12">
                     <div data-node="couple-marcin-jadwiga" class="${showSiblings ? "col-8" : "col-8 start-3"} couple-box">
-                      <div class="marriage-center"><span class="marriage-tag">Ślub ok. 1900 · Zwięczyca nr 173</span></div>
+                      <div class="marriage-center"><span class="marriage-tag">Ślub 27.11.1900 · Zwięczyca (akt 9)</span></div>
                       <div class="grid-2">
                         ${personCard("marcin_baran")}
                         ${personCard("jadwiga_mirek")}
@@ -252,11 +280,11 @@
                   </div>
                 </div>
                 <div>
-                  <div class="gen-label">Pokolenie V · Dziadkowie (Stanisław Baran × Jadwiga Wytrykowska) i rodzeństwo</div>
+                  <div class="gen-label">Pokolenie V · Dziadkowie (Stanisław Baran × Antonina Jadwiga Wytrykowska) i rodzeństwo</div>
                   ${onlyDirect ? `
                     <div class="grid-12">
                       <div data-node="couple-stanislaw-jadwiga-b" class="col-8 start-3 couple-box">
-                        <div class="marriage-center"><span class="marriage-tag">Ślub po 1945 · Rzeszów / Boguchwała (d. Racławówka)</span></div>
+                        <div class="marriage-center"><span class="marriage-tag">Ślub 20.03.1947 · USC Warszawa</span></div>
                         <div class="grid-2">
                           ${personCard("stanislaw_baran")}
                           ${personCard("jadwiga_w_baran")}
@@ -276,7 +304,7 @@
                         </div>
                       </div>
                       <div data-node="couple-stanislaw-jadwiga-b" class="col-7 couple-box">
-                        <div class="marriage-center"><span class="marriage-tag">Ślub po 1945 · Rzeszów / Boguchwała (d. Racławówka)</span></div>
+                        <div class="marriage-center"><span class="marriage-tag">Ślub 20.03.1947 · USC Warszawa</span></div>
                         <div class="grid-2">
                           ${personCard("stanislaw_baran")}
                           ${personCard("jadwiga_w_baran")}

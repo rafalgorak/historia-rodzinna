@@ -1,18 +1,18 @@
 /* ==========================================================================
-   Kronika Rodzinna — Zweryfikowane dane źródłowe (stan na 20.12.2026)
+   Kronika Rodzinna — Zweryfikowane dane źródłowe (stan na 23.12.2026)
    Wyłącznie przodkowie historyczni — brak szczegółowych danych osób żyjących.
    ========================================================================== */
 
 window.FAMILY_DATA = {
-  updatedAt: "20 grudnia 2026",
+  updatedAt: "23 grudnia 2026",
 
   branchesSummary: [
     {
       id: "baranowie",
-      kicker: "Podkarpacie → Kujawsko-Pomorskie · 5 pokoleń",
-      title: "Baranowie, Górowie i Mirkowie",
-      summary: "Od chłopów pańszczyźnianych w Chechłach pod Ropczycami (ok. 1795), przez samotną służącą Mariannę i jej syna Marcina oddanego na wychowanie do Zwięczycy (dom Mirków nr 173), po dziadka Stanisława (ur. 1914) pochowanego w Wąbrzeźnie.",
-      stats: "Chechły · Ropczyce · Zwięczyca · Wąbrzeźno"
+      kicker: "Podkarpacie → Warszawa / Kujawsko-Pomorskie · 5 pokoleń [dok]",
+      title: "Baranowie, Górowie, Mirkowie i Rakowie",
+      summary: "Od Andrzeja Raka i Barbary Gwizdak ze Zwięczycy (ślub 1793), chłopów z Chechłów pod Ropczycami (ok. 1795) i kucharza dworskiego Antoniego Mirka (dwór nr 1), przez dom Mirków nr 173 i narodziny Stanisława Barana (02.11.1914), po ślub w Warszawie (20.03.1947) i grób w Wąbrzeźnie.",
+      stats: "Chechły · Ropczyce · Zwięczyca (dwór nr 1, domy 56 i 173) · Warszawa · Wąbrzeźno"
     },
     {
       id: "wytrykowscy",
@@ -38,18 +38,22 @@ window.FAMILY_DATA = {
   ],
 
   timeline: [
+    { year: "1793–1795", title: "Zwięczyca: ślub Andrzeja Raka i bożonarodzeniowy chrzest Stefana", desc: "11 listopada 1793 r. Andrzej Rak (ur. ok. 1768, dom 56 w spisie z 1786 r.) poślubia Barbarę Gwizdak. Ich syn Stefan zostaje ochrzczony 25 grudnia 1795 r." },
     { year: "ok. 1795", title: "Ślub Jana Barana i Małgorzaty z Pleziów", desc: "Najstarszy znany ślad Baranów w Chechłach (par. Ropczyce), jeszcze w czasach pańszczyzny." },
     { year: "1811", title: "Ślub Józefa Zakrzewskiego i Magdaleny Bieńkowskiej", desc: "Parafia Okuniew (Kaleń). Akt zgonu Magdaleny z 1866 r. cofa linię do XVIII-wiecznej Glinianki." },
     { year: "1822", title: "Narodziny Elżbiety Kobrzak w Błoniu", desc: "Córka Antoniego Kobrzaka i Marianny z d. Rudniak (rodzina z Pustelnika i Błonia, później w Kaleni)." },
-    { year: "1836–1848", title: "Chechły: ślub Mateusza, rabacja, głód i uwłaszczenie", desc: "Mateusz Baran poślubia Mariannę Górę (1836). Rodzina przetrwa rabację galicyjską (1846) i głód (1847)." },
+    { year: "1836–1848", title: "Chechły i dwór w Zwięczycy: śluby Mateusza Barana i kucharza Antoniego Mirka", desc: "Mateusz Baran poślubia Mariannę Górę (1836), a w dworze Zwięczyca nr 1 kucharz Antoni Mirek żeni się z Marią Piróg/Kuk (20.11.1837). Dekadę później region dotyka rabacja (1846) i głód (1847)." },
     { year: "1843", title: "Narodziny Walentego Frynia w Woli Dalszej", desc: "Dokładna data (16.04.1843) zachowała się w akcie zgonu z 1920 r. (dom nr 106, par. Łańcut-Fara)." },
     { year: "1858", title: "Ślub Adama Wytrykowskiego i Marianny Zakrzewskiej", desc: "30 sierpnia w Okuniewie (akt 22) — przy obecności rodziców, ślusarzy Piotra i Marianny z Perzanowskich." },
+    { year: "1866", title: "Ślub Stanisława Mirka i 15-letniej Agnieszki Rak", desc: "15 października w Zwięczycy (za zgodą sądu opiekuńczego). Doczekają się dziesięciorga dzieci, w tym bliźniaczek z 23.12.1875 r." },
     { year: "1877", title: "Narodziny Marcina Barana w Ropczycach", desc: "20 października, przedmieście Średnie 85. Ołówkowy dopisek w księdze: „wychowany w Zwięczycach pod Rzeszowem”." },
     { year: "1893", title: "Ślub Tomasza Góraka i Katarzyny Juchy", desc: "7 lutego w Soninie (akt 3). Przez ponad 20 lat przyjdzie na świat dziesięcioro ich dzieci." },
+    { year: "1900", title: "Ślub Marcina Barana i Jadwigi Mirek", desc: "27 listopada w Zwięczycy (akt 9). Marcin wprowadza się do domu Mirków nr 173." },
     { year: "1911", title: "Ślub Stanisława Wytrykowskiego i Wiktorii Rybak", desc: "31 stycznia w Kobyłce (akt 17). Wiktoria była córką dróżnika kolei warszawsko-petersburskiej." },
+    { year: "1914", title: "Narodziny dziadka Stanisława Barana w Zwięczycy", desc: "2 listopada (dom nr 173, akt 53) — w wojennej jesieni 1914 r. Chrzestną była ciocia Aniela Mirek (ur. 1882)." },
     { year: "1937", title: "Ślub Jana Góraka i Zofii Więcek", desc: "29 kwietnia w Głuchowie (akt 3). Adnotacja USC utrwaliła datę zgonu Jana w Soninie (23.11.1966)." },
     { year: "1944–1959", title: "Powstanie Warszawskie, Stalag XI-A i trop Coventry", desc: "Stanisław Wytrykowski (ur. 1924) trafia do niewoli po kapitulacji Żoliborza. Archiwa w Kew notują naturalizację w Coventry (1959)." },
-    { year: "po 1945", title: "Połączenie Mazowsza z Podkarpaciem", desc: "Stanisław Baran (ur. 1914) i Jadwiga z Wytrykowskich zakładają dom w Zwięczycy pod Rzeszowem." }
+    { year: "20.03.1947", title: "Ślub w Warszawie: połączenie Mazowsza z Podkarpaciem", desc: "Stanisław Baran (ur. 1914) i Antonina Jadwiga Wytrykowska biorą ślub w USC w Warszawie (dopisek na akcie chrztu z 1914 r.), po czym osiadają w Zwięczycy." }
   ],
 
   people: {
@@ -170,54 +174,200 @@ window.FAMILY_DATA = {
       grave: "Nieznany (Rzeszów lub Ropczyce).",
       next: "Księgi urodzeń Chechłów sprzed 1870 r. (par. Ropczyce / AD Tarnów) oraz księgi zgonów Rzeszowa po 1880 r."
     },
-    stanislaw_mirek: {
-      name: "Stanisław Mirek",
-      role: "Prapradziadek (Mirkowie)",
-      dates: "żył w IV 1912 r.",
-      place: "Zwięczyca nr 173 (par. Rzeszów-Fara)",
+    piotr_katarzyna_mirek: {
+      name: "Piotr Mirek & Katarzyna",
+      role: "4×pradziadkowie (Mirkowie)",
+      dates: "żyli w XI 1837 r.",
+      place: "Okolice Rzeszowa / Zwięczyca",
       branch: "baranowie",
       direct: true,
       tag: "dok",
       graveStatus: "unknown",
       facts: [
-        { t: "dok", text: "Mąż Agnieszki z Raków; gospodarz domu Zwięczyca nr 173 (tam zmarła żona i tam mieszkała córka Jadwiga z Marcinem Baranem)." },
-        { t: "dok", text: "Żył jeszcze 06.04.1912 r. (w akcie zgonu Agnieszki zapisana jako „uxor Stanislai”)." },
-        { t: "dok", text: "Dzieci: Jadwiga (× Marcin Baran), Katarzyna (× Jakub Kozioł) i Jan (× Zofia Palczak)." }
+        { t: "dok", text: "Najstarsi znani Mirkowie w linii prostej — rodzice Antoniego Mirka (kucharza dworskiego w Zwięczycy), znani z jego aktu ślubu (20.11.1837, Skanoteka id4767 sygn. 4550, plik 047.jpg)." },
+        { t: "dok", text: "W listopadzie 1837 r. Piotr osobiście wyraził zgodę na ślub 23-letniego syna (w Galicji pełnoletność osiągano dopiero w wieku 24 lat)." },
+        { t: "dok", text: "Ciekawostka: w księgach Zwięczycy (śluby 1803–1818, chrzty 1810–1817) brak tej pary — jako rodzina kucharza dworskiego mogli przybyć z Rzeszowa lub sąsiednich dóbr (w okolicy Mirkowie notowani m.in. w Czudcu/Lubeni i Przeworsku)." },
+        { t: "dok", text: "Etymologia (IJP PAN): nazwisko Mirek pochodzi od staropolskich imion z członem Mir- (pokój), poświadczone już w 1210 r.; dziś nosi je ok. 4,6 tys. Polaków (ponad połowa w Małopolsce, ok. 195 na Podkarpaciu)." }
+      ],
+      grave: "Parafia Rzeszów-Fara lub sąsiednia parafia.",
+      next: "Sprawdzić chrzest Antoniego (~1814) w księdze miasta Rzeszów (Skanoteka id4767, jedn. 3570, lata 1807–1817)."
+    },
+    bartlomiej_pirog_kuk: {
+      name: "Bartłomiej Piróg (Kuk) & Agnieszka z Gieroniów",
+      role: "4×pradziadkowie (po kądzieli)",
+      dates: "dzieci 1810–1817 · Bartłomiej żył w XI 1837",
+      place: "Zwięczyca nr 98 i 38 (par. Rzeszów-Fara)",
+      branch: "baranowie",
+      direct: true,
+      tag: "dok",
+      graveStatus: "unknown",
+      facts: [
+        { t: "dok", text: "Rodzice Marii (ur. 1/2.01.1814, dom nr 98), żony kucharza Antoniego Mirka; znane także siostry Jadwiga (ur. 04.10.1810) i Józefa (ur. 15.03.1817, dom nr 38)." },
+        { t: "dok", text: "Ciekawostka: rozwiązali zagadkę „trzech nazwisk” córki Marii (Kuglanka 1837 / Kuk 1838 / Piróg 1875–82) — w księgach chrztów Zwięczycy (id4767 sygn. 3545) ta sama para występuje wymiennie jako Bartłomiej Kuk (1810, 1812) i Bartłomiej Piróg (1814, 1817)." },
+        { t: "dok", text: "W listopadzie 1837 r. Bartłomiej żył i udzielił ojcowskiej zgody na ślub córki Marii z Antonim Mirkiem." }
+      ],
+      grave: "Parafia Rzeszów-Fara.",
+      next: "Księgi Zwięczycy sprzed 1810 r. (ślub Bartłomieja z Agnieszką Gieroń)."
+    },
+    andrzej_rak_barbara_gwizdak: {
+      name: "Andrzej Rak & Barbara z Gwizdaków",
+      role: "4×pradziadkowie (Rakowie)",
+      dates: "Andrzej ur. ~1768 · Barbara ur. ~1774 · ślub 11.11.1793",
+      place: "Zwięczyca nr 19 → 56 (par. Rzeszów-Fara)",
+      branch: "baranowie",
+      direct: true,
+      tag: "dok",
+      graveStatus: "unknown",
+      facts: [
+        { t: "dok", text: "Najstarsi udokumentowani przodkowie w Zwięczycy! Ślub 11.11.1793 w Zwięczycy dom nr 19 (Andrzej 25 l., Barbara 19 l.; świadkowie Jan Gwizdak i Jakub Szczepanik — id4767 sygn. 4550, 013.jpg)." },
+        { t: "dok", text: "Zagrodnik (hortulanus); w spisie właścicieli domów Zwięczycy z 1786 r. pod numerem 56 widnieje „Andr. Rak” (tam urodził się syn Stefan w 1795 r. i mieszkał jeszcze w 1848 r.)." },
+        { t: "dok", text: "Ciekawostka: w akcie ślubu syna Stefana z 17.11.1817 zachowała się polska formuła zgody z własnoręcznymi znakami krzyża: „Jędrzey Rak Oyciec +, Mariana Gwizdakowna Matka +” (w 1817 r. Barbarę zapisano jako Mariannę)." }
+      ],
+      grave: "Parafia Rzeszów-Fara.",
+      next: "Sprawdzić księgę zgonów Zwięczycy (id4767 sygn. 5550) po 1817 r."
+    },
+    katarzyna_michalska: {
+      name: "Katarzyna Michalska (c. Franciszka)",
+      role: "4×prababcia (Michalscy)",
+      dates: "żyła w XI 1824 r.",
+      place: "Zwięczyca nr 43 (par. Rzeszów-Fara)",
+      branch: "baranowie",
+      direct: true,
+      tag: "dok",
+      graveStatus: "unknown",
+      facts: [
+        { t: "dok", text: "Córka Franciszka Michalskiego ze Zwięczycy; 29.11.1824 w domu nr 43 urodziła nieślubną córkę Mariannę (id4767 sygn. 3545, plik 078.jpg, s. 345)." },
+        { t: "dok", text: "Jej wnuczka Agnieszka Rak poślubiła w 1866 r. Stanisława Mirka." }
+      ],
+      grave: "Parafia Rzeszów-Fara.",
+      next: "Można poszukać chrztu Katarzyny (c. Franciszka Michalskiego) ok. 1795–1806 w księdze 3545."
+    },
+    antoni_mirek: {
+      name: "Antoni Mirek",
+      role: "3×pradziadek (Mirkowie)",
+      dates: "ur. ok. 1814–1816 – zm. 25.09.1841",
+      place: "Zwięczyca nr 1 — dwór (Aula)",
+      branch: "baranowie",
+      direct: true,
+      tag: "dok",
+      graveStatus: "unknown",
+      facts: [
+        { t: "dok", text: "Syn Piotra Mirka i Katarzyny; kucharz dworski (coquus) w dworze Zwięczyca (dom nr 1 = Aula — tam mieszkali rządca, ekonom i służba dworska)." },
+        { t: "dok", text: "Ślub 20.11.1837 w Zwięczycy (23 l., dom 1) z 19-letnią Marią (Kuglanką / Piróg-Kuk), za zgodą ojców obojga małoletnich. Świadkami byli ludzie ze dworu: krawiec Antoni Stachowski i służący Józef Gładziński (id4767/4550, 047.jpg)." },
+        { t: "dok", text: "Zmarł młodo 25.09.1841 w dworze nr 1 (poch. 27.09), mając zaledwie 25 lat — przyczyna: zapalenie płuc (Lungenentzündung, id4767/5550, 068.jpg). Osierocił 3-letniego syna Stanisława." },
+        { t: "dok", text: "Ciekawostka: zaledwie 2 miesiące wcześniej (28.07.1841) zmarł 70-letni poprzedni kucharz dworski Antoni Owczarski — po śmierci młodego Antoniego Mirka dwór stracił obu kucharzy w jedno lato!" }
+      ],
+      grave: "Parafia Rzeszów-Fara.",
+      next: "Sprawdzić chrzest (~1814) w księgach miasta Rzeszów (id4767 sygn. 3570)."
+    },
+    maria_pirog_mirek: {
+      name: "Maria z Pirógów (Kuk / Kuglanka)",
+      role: "3×prababcia (Mirkowie)",
+      dates: "ur. 1/2.01.1814 – zm. 03.05.1857",
+      place: "Zwięczyca nr 98 → 1 (dwór) → 9",
+      branch: "baranowie",
+      direct: true,
+      tag: "dok",
+      graveStatus: "unknown",
+      facts: [
+        { t: "dok", text: "Ur. 1/2.01.1814 w Zwięczycy nr 98 jako Marianna, córka Bartłomieja Piróga (vel Kuka) i Agnieszki z Gieroniów (id4767/3545, 059.jpg)." },
+        { t: "dok", text: "Ciekawostka: w metrykach z lat 1837–1882 jej nazwisko panieńskie zapisano na trzy sposoby — „Kuglanka” (ślub 1837), „Kuk” (chrzest syna 1838) i „Piróg” (chrzty wnuków 1875–82), bo jej ojciec używał obu nazwisk/przydomków." },
+        { t: "dok", text: "Po śmierci męża Antoniego (1841) nie wyszła ponownie za mąż; zmarła 03.05.1857 w domu nr 9 (44 l., gruźlica płuc — Phthisis pulmonalis), pochowana bezpłatnie (gratis) jako uboga wdowa po kucharzu dworskim (id4767/5600, 015.jpg)." }
+      ],
+      grave: "Parafia Rzeszów-Fara (pochówek gratis, 05.05.1857).",
+      next: "Wątek w pełni udokumentowany od chrztu po zgon."
+    },
+    stefan_rak: {
+      name: "Stefan (Szczepan) Rak",
+      role: "3×pradziadek (Rakowie)",
+      dates: "ur. 25.12.1795 – zm. 02.10.1856",
+      place: "Zwięczyca nr 56 → 36 → 9",
+      branch: "baranowie",
+      direct: true,
+      tag: "dok",
+      graveStatus: "unknown",
+      facts: [
+        { t: "dok", text: "Ochrzczony 25.12.1795 (Boże Narodzenie, w wigilię św. Szczepana!) w Zwięczycy dom nr 56, syn Andrzeja Raka i Barbary z Gwizdaków (id4767/3545, 028.jpg)." },
+        { t: "dok", text: "1. ślub 17.11.1817 (dom 56) z Marianną Standyło (id4767/4550, 029.jpg) — dzieci z 1. małżeństwa: Szymon (śl. 1839 i 1848), Wiktoria (śl. 1839, †1855) i starsza Agnieszka I (śl. 1846, †1855)." },
+        { t: "dok", text: "2. ślub 20.11.1848 (dom 56, akt 10) jako 53-letni wdowiec z 24-letnią wdową Marią Kuśtek z d. Michalską (id4767/4550, 059.jpg) — córki: Katarzyna (02.11.1849) i Agnieszka II (26.07.1851 — miał więc dwie córki o imieniu Agnieszka!)." },
+        { t: "dok", text: "Ciekawostka: 29.11.1824 — dokładnie w dniu narodzin swojej przyszłej drugiej żony Marii — był chrzestnym sąsiadki w akcie wpisanym linijkę wyżej na tej samej stronie księgi!" },
+        { t: "dok", text: "Zmarł 02.10.1856 w domu nr 9 (61 l., chałupnik/casarius, wdowiec, starość — id4767/5600, 014.jpg), rok po tragicznej epidemii cholery 1855 r., w której stracił obie dorosłe córki z pierwszego małżeństwa." }
+      ],
+      grave: "Parafia Rzeszów-Fara.",
+      next: "Wątek w pełni udokumentowany od chrztu po zgon."
+    },
+    maria_michalska_rak: {
+      name: "Maria z Michalskich (1° v. Kuśtek)",
+      role: "3×prababcia (Rakowie)",
+      dates: "ur. 29.11.1824 – zm. przed 02.10.1856",
+      place: "Zwięczyca nr 43 → 52 → 56 → 36",
+      branch: "baranowie",
+      direct: true,
+      tag: "dok",
+      graveStatus: "unknown",
+      facts: [
+        { t: "dok", text: "Ur. 29.11.1824 w Zwięczycy nr 43, nieślubna córka Katarzyny Michalskiej (c. Franciszka — id4767/3545, 078.jpg)." },
+        { t: "dok", text: "1. ślub 25.10.1847 (dom 52, 23 l.) z wyrobnikiem Piotrem Kuśtkiem (27 l.), który zmarł w ciągu roku (id4767/4550, 057.jpg)." },
+        { t: "dok", text: "2. ślub 20.11.1848 (dom 56, 24 l.) z 53-letnim wdowcem Stefanem Rakiem (id4767/4550, 059.jpg); matka Katarzyny (1849) i Agnieszki (26.07.1851; w akcie wnuka Jana z 1880 r. zapisana raz jako „Zamora”)." },
+        { t: "dok", text: "Zmarła przed 02.10.1856 (Stefan zmarł jako wdowiec). Brak jej zgonu w Zwięczycy za VII 1851 – X 1856 — prawdopodobnie zmarła w szpitalu powszechnym w Rzeszowie." }
+      ],
+      grave: "Parafia Rzeszów-Fara (prawdop. szpital Rzeszów).",
+      next: "Sprawdzić księgę zgonów miasta Rzeszów 1851–1856 (id4767 sygn. 5590)."
+    },
+    stanislaw_mirek: {
+      name: "Stanisław Mirek",
+      role: "Prapradziadek (Mirkowie)",
+      dates: "ur. 24.03.1838 – zm. po 1924 (najpewniej 1925–1936)",
+      place: "Zwięczyca nr 1 → 9 → 6 → 108 → 73 → 173",
+      branch: "baranowie",
+      direct: true,
+      tag: "dok",
+      graveStatus: "unknown",
+      facts: [
+        { t: "dok", text: "Ur. 24.03.1838 w dworze Zwięczyca (dom nr 1), syn kucharza dworskiego Antoniego Mirka i Marii z Pirógów/Kuków; chrzestni ze służby dworskiej (famuli aulici — id4767/3595, 003.jpg)." },
+        { t: "dok", text: "W wieku 3 lat stracił ojca (1841), a mając 19 lat — matkę (1857). Ślub 15.10.1866 (dom nr 9, 28 l.) z 15-letnią Agnieszką Rak (zgoda sądu opiekuńczego 19.09.1866 nr 7507 — id4767/4550, 094.jpg)." },
+        { t: "dok", text: "Ciekawostka: droga awansu i przeprowadzek — z wyrobnika (mercenarius, 1875) stał się samodzielnym rolnikiem (agricola, od 1880); jego rodzina mieszkała pod 6 numerami domów (1 → 9 → 6 → 108 → 73 → 173), a w domu 173 doczekał 10 dzieci i wnuków!" },
+        { t: "dok", text: "Owdowiał 06.04.1912. W księgach zgonów Zwięczycy sprawdzono lata 1911–1924 oraz 1937–1945 (brak wpisu) — zmarł więc najpewniej między 1925 a 1936 r. (w wieku 87–98 lat!)." }
       ],
       grave: "Prawdopodobnie cmentarz w Rzeszowie lub Zwięczycy.",
-      next: "Zgonu szukać w lukach indeksowych Rzeszów-Fara (1914–1916 lub po 1921 r.)."
+      next: "Sprawdzić księgę zgonów Zwięczycy 1925–1936 (SzwA 59/1132/0/-/46, skany 116–181)."
     },
     agnieszka_rak: {
       name: "Agnieszka z d. Rak",
       role: "Praprababcia (Mirkowie)",
-      dates: "ur. ok. 1847 – zm. 06.04.1912",
-      place: "Zwięczyca nr 173",
+      dates: "ur. 26.07.1851 – zm. 06.04.1912",
+      place: "Zwięczyca nr 36 → 9 → 173",
       branch: "baranowie",
       direct: true,
       tag: "dok",
       graveStatus: "unknown",
       facts: [
-        { t: "dok", text: "Żona Stanisława Mirka, matka Jadwigi, Katarzyny i Jana." },
-        { t: "dok", text: "Zmarła 06.04.1912 w Zwięczycy nr 173 (poch. 09.04), lat 65, reumatyzm (akt 8/1912, SzwA 59/1132/0/-/13)." }
+        { t: "dok", text: "Ur. 26.07.1851 w Zwięczycy nr 36, córka Stefana Raka i Marii z Michalskich (id4767/3595, 029.jpg). W wieku 5 lat została sierotą po śmierci obojga rodziców." },
+        { t: "dok", text: "Ślub 15.10.1866 (Zwięczyca nr 9) ze Stanisławem Mirkiem — miała dokładnie 15 lat i 3 miesiące (zapisano 16 l.), stąd wymagana była specjalna zgoda sądu opiekuńczego (nr 7507)." },
+        { t: "dok", text: "Urodziła dziesięcioro dzieci (1870–1893), w tym bliźniaczki w przededniu Wigilii 1875 r. (Jadwigę i Mariannę I)." },
+        { t: "dok", text: "Zmarła 06.04.1912 w Zwięczycy nr 173 (poch. 09.04, ks. Fr. Lonc), reumatyzm (akt 8/1912, SzwA 59/1132/0/-/46 skan 83). W akcie zgonu zawyżono jej wiek do 65 l. — akt chrztu rozstrzyga, że miała 60 lat." }
       ],
       grave: "Parafia Rzeszów-Fara.",
-      next: "Ślub ze Stanisławem Mirkiem (ok. 1865–1872) — księgi Zwięczycy sprzed 1889 r. w parafii Rzeszów-Fara."
+      next: "Wątek w pełni udokumentowany od chrztu po zgon."
     },
     sib_mirkowie: {
-      name: "Rodzeństwo Jadwigi z Mirków (2)",
-      role: "Katarzyna Kozioł & Jan Mirek",
-      dates: "Zwięczyca 1896–1909+",
-      place: "Zwięczyca",
+      name: "Rodzeństwo Jadwigi z Mirków (9)",
+      role: "Dzieci Stanisława Mirka i Agnieszki Rak",
+      dates: "Zwięczyca 1870–1981",
+      place: "Zwięczyca (domy 6, 108, 73, 173, 117)",
       branch: "baranowie",
       direct: false,
       tag: "dok",
       graveStatus: "unknown",
       facts: [
-        { t: "dok", text: "Katarzyna Mirek × Jakub Kozioł — dzieci: Marianna (1896), Jan (1902), Władysław (1905), Stefania (1909). Oboje byli chrzestnymi dzieci Marcina i Jadwigi." },
-        { t: "dok", text: "Jan Mirek × Zofia Palczak — córka Katarzyna (ur. 21.02.1904)." }
+        { t: "dok", text: "Katarzyna (25.11.1870 – 01.03.1942, dom 243, astma; śl. 20.11.1894 z żołnierzem 40 pp Jakubem Koziołem) — z mężem trzymała do chrztu dzieci Marcina i Jadwigi." },
+        { t: "dok", text: "Marianna I (23–26.12.1875, dom 6) — siostra bliźniaczka prababki Jadwigi, żyła zaledwie 3 dni! Kolejna córka, Marianna II (ur. 16.06.1878), poślubiła 28.10.1908 Teofila Witkowskiego." },
+        { t: "dok", text: "Jan (ur. 02.05.1880, dom 108; śl. 18.05.1903 Zofia Palczak); Aniela/Angela (ur. 31.07.1882, dom 73 — panna, chrzestna dziadka Stanisława Barana 14.11.1914!)." },
+        { t: "dok", text: "Zmarli w dzieciństwie: Józef (1885–1885) i Tomasz (23.11.1887 – 10.10.1889). Najmłodsza córka: Anna (ur. 21.05.1893)." },
+        { t: "dok", text: "Stanisław Mirek jr. (ur. 29.04.1890; śl. 14.02.1914 Julia Gieroń, dom 117 — ich córka Jadwiga żyła 12.10.1914 – 17.08.1981). Wdowa Julia wyszła w 1924 r. za Józefa Szalachę, który zginął od granatu 02.08.1944 w domu nr 117 podczas walk o Rzeszów (tam też zmarła w 1941 r. prababka Jadwiga Baran!)." }
       ],
       grave: "Zwięczyca / Rzeszów.",
-      next: "Bliska rodzina wspierająca Marcina Barana w Zwięczycy."
+      next: "Sprawdzić akta hipoteczne Zwięczycy (AP Rzeszów 59/1972/0/-/282/49 z lat 1933–34 dot. linii Stanisława jr.)."
     },
     marcin_baran: {
       name: "Marcin Baran",
@@ -229,28 +379,30 @@ window.FAMILY_DATA = {
       tag: "dok",
       graveStatus: "unknown",
       facts: [
-        { t: "dok", text: "Ur. 20.10.1877, chrzest 24.10.1877, Ropczyce-Fara (Średnie 85, akt 50/1877); nieślubny syn służącej Marianny Baran." },
+        { t: "dok", text: "Ur. 20.10.1877, chrzest 24.10.1877, Ropczyce-Fara (Średnie 85, akt 50/1877); nieślubny syn służącej Marianny Baran (c. Mateusza i Marii z Gór)." },
         { t: "dok", text: "Dopisek ołówkiem pod aktem chrztu: „wychowany w Zwięczycach pod Rzeszowem”." },
-        { t: "dok", text: "Wyrobnik/robotnik; ok. 1900 r. poślubił Jadwigę Mirek i zamieszkał w domu Mirków (Zwięczyca nr 173). Żył jeszcze w XI 1926." }
+        { t: "dok", text: "Robotnik/wyrobnik; 27.11.1900 w Zwięczycy (akt 9/1900, id5875/4500, 044.jpg) poślubił Jadwigę Mirek (świadkowie: Franciszek Pięta [?] i szwagier Jakub Kozioł) i zamieszkał w domu Mirków nr 173." },
+        { t: "dok", text: "Ojciec Franciszka (1901), Stefanii (1906) oraz Stanisława (02.11.1914 — ojcostwo ostatecznie potwierdzone dokumentem z 1914 r.!). Żył jeszcze w XI 1926; brak jego zgonu w Zwięczycy 1937–1945 (zmarł 1927–1936 lub po 1945 r.)." }
       ],
       grave: "Nieznany (Zwięczyca / Rzeszów).",
-      next: "Akt ślubu ok. 1900 r. (Rzeszów-Fara księga wsi lub Ropczyce) oraz zgon po 1926 r. (USC Rzeszów/Boguchwała)."
+      next: "Sprawdzić księgę zgonów Zwięczycy 1925–1936 (SzwA 59/1132/0/-/46) oraz ewentualny zgon po 1945 r. w USC Boguchwała/Rzeszów."
     },
     jadwiga_mirek: {
       name: "Jadwiga z d. Mirek",
       role: "Prababcia (Baranowie)",
-      dates: "ur. ok. 1876 – żyła w XI 1926",
-      place: "Zwięczyca nr 173",
+      dates: "ur. 23.12.1875 – zm. 08.02.1941",
+      place: "Zwięczyca nr 6 → 173 → 117",
       branch: "baranowie",
       direct: true,
       tag: "dok",
-      graveStatus: "unknown",
+      graveStatus: "lead",
       facts: [
-        { t: "dok", text: "Córka Stanisława Mirka i Agnieszki z Raków; ok. 1900 r. poślubiła Marcina Barana." },
-        { t: "dok", text: "Matka Franciszka (1901) i Stefanii (1906) oraz najpewniej Stanisława (1914 — miała wtedy ok. 38 lat [?])." }
+        { t: "dok", text: "Ur. 23.12.1875 w Zwięczycy nr 6 jako bliźniaczka (jej siostra Marianna I zmarła po 3 dniach — id5875/3500, 015.jpg); córka Stanisława Mirka i Agnieszki Rak." },
+        { t: "dok", text: "Ślub 27.11.1900 w Zwięczycy (akt 9/1900) z Marcinem Baranem; matka Franciszka (1901), Stefanii (1906) oraz Stanisława (02.11.1914 — w pełni potwierdzona dokumentem!)." },
+        { t: "dok", text: "Zmarła 08.02.1941 (pogrzeb 11.02.1941, ks. St. Trybus) w Zwięczycy pod numerem 117 (dom rodziny jej brata Stanisława Mirka jr.), przyczyna: paraliż (Sparaliżowana, SS provisa — id5875/5505, 007.jpg, akt 1/1941)." }
       ],
-      grave: "Nieznany (Zwięczyca / Rzeszów).",
-      next: "Akt urodzenia Stanisława (1914) potwierdzi ją jednoznacznie; zgon w USC Rzeszów/Boguchwała (d. Racławówka)."
+      grave: "Cmentarz parafialny w Zwięczycy (pogrzeb 11.02.1941, ks. St. Trybus).",
+      next: "Sprawdzić w kancelarii parafii w Zwięczycy, czy grób z 1941 r. się zachował."
     },
     franciszek_baran: {
       name: "Franciszek Baran",
@@ -281,7 +433,7 @@ window.FAMILY_DATA = {
         { t: "dok", text: "Ur. 25.10.1906, chrzest 27.10.1906, akt 46/1906 Zwięczyca (pag. 283, skan 168); chrzestna: ciocia Katarzyna Kozioł z d. Mirek." }
       ],
       grave: "Nieznany.",
-      next: "Dalsze losy do ustalenia (ślub ok. 1925–1935 w Rzeszowie-Farze)."
+      next: "Dalsze losy do ustalenia (ślub ok. 1925–1935 w Zwięczycy / Rzeszowie-Farze)."
     },
     irena_baran: {
       name: "Irena Baran",
@@ -302,36 +454,37 @@ window.FAMILY_DATA = {
     stanislaw_baran: {
       name: "Stanisław Baran",
       role: "Dziadek",
-      dates: "ur. 1914 – zm. lata 80. XX w.",
-      place: "Zwięczyca → grób Wąbrzeźno",
+      dates: "ur. 02.11.1914 – zm. lata 80. XX w.",
+      place: "Zwięczyca 173 → Warszawa → Zwięczyca · grób Wąbrzeźno",
       branch: "baranowie",
       direct: true,
-      tag: "rodz",
+      tag: "dok",
       graveStatus: "lead",
       facts: [
-        { t: "rodz", text: "Ur. 1914 w Zwięczycy; potwierdzony przekazem rodzinnym jako syn Marcina Barana (matka najpewniej Jadwiga z Mirków [?])." },
-        { t: "rodz", text: "Po 1945 r. poślubił Jadwigę z Wytrykowskich (Rzeszów / Boguchwała / d. Racławówka); mieszkali w Zwięczycy." },
-        { t: "rodz", text: "Zmarł w latach 80. podczas odwiedzin u córki w Wąbrzeźnie i tam został pochowany." },
-        { t: "dok", text: "Wykluczeni imiennicy: Stanisław ur. 1897 Ruska Wieś (†1914) oraz FS P7LD-SBB z Zarzecza (1913)." }
+        { t: "dok", text: "Ur. 02.11.1914, chrzest 14.11.1914 w Zwięczycy nr 173 (akt 53/1914, Skanoteka id6086/3500, 019.jpg) — syn Marcina Barana (robotnika) i Jadwigi z Mirków." },
+        { t: "dok", text: "Chrzestni: Jan Rączy (robotnik) i ciocia Aniela (Angela) Mirek, panna (ur. 31.07.1882). Data 27.11.1900 u dołu kolumny to data ślubu rodziców (obok dat ich urodzin: 20.10.1877 i 23.12.1875)." },
+        { t: "dok", text: "Dopisek na akcie chrztu: „Zawarł związek małżeński w U.S.C. w Warszawie dnia 20.III.1947 r. z Antoniną Jadwigą Wytrykowską” — był to więc ślub warszawski, nie rzeszowski!" },
+        { t: "rodz", text: "Po ślubie mieszkali w Zwięczycy. Zmarł w latach 80. podczas odwiedzin u córki w Wąbrzeźnie i tam został pochowany." }
       ],
       grave: "Cmentarz w Wąbrzeźnie (kujawsko-pomorskie) — do ustalenia kwatera i dokładna data zgonu.",
-      next: "1) AP Rzeszów (59/1132/0) / par. Rzeszów-Fara o akt ur. 1914; 2) USC Wąbrzeźno o akt zgonu; 3) USC Boguchwała/Rzeszów (d. Racławówka) o akt ślubu."
+      next: "1) USC Warszawa o odpis zupełny ślubu (20.03.1947); 2) USC Wąbrzeźno o akt zgonu (lata 80.)."
     },
     jadwiga_w_baran: {
-      name: "Jadwiga z Wytrykowskich",
+      name: "Antonina Jadwiga z Wytrykowskich",
       role: "Babcia",
-      dates: "zm. ok. 1974",
-      place: "Wołomin → Zwięczyca",
+      dates: "ślub 20.03.1947 Warszawa – zm. ok. 1974",
+      place: "Wołomin → Warszawa → Zwięczyca",
       branch: "baranowie",
       direct: true,
-      tag: "rodz",
+      tag: "dok",
       graveStatus: "lead",
       facts: [
-        { t: "rodz", text: "Córka Stanisława Wytrykowskiego i Wiktorii z Rybaków z Wołomina." },
-        { t: "rodz", text: "Po wojnie poślubiła Stanisława Barana i zamieszkała w Zwięczycy; zmarła prawdopodobnie w 1974 r." }
+        { t: "dok", text: "Pełne imiona ujawnione w adnotacji na akcie chrztu męża (1914/53): Antonina Jadwiga Wytrykowska." },
+        { t: "dok", text: "20.03.1947 w USC w Warszawie zawarła związek małżeński ze Stanisławem Baranem (ur. 02.11.1914 w Zwięczycy)." },
+        { t: "rodz", text: "Córka Stanisława Wytrykowskiego i Wiktorii z Rybaków z podwarszawskiego Wołomina; zamieszkała z mężem w Zwięczycy i zmarła prawdopodobnie ok. 1974 r." }
       ],
       grave: "Do sprawdzenia: cmentarz parafialny w Zwięczycy (par. św. Józefa), cmentarz komunalny Rzeszów-Zwięczyca lub Boguchwała.",
-      next: "Odpis zupełny aktu zgonu (~1974) i ślubu (~1945–47) z USC Boguchwała / USC Rzeszów (z dopiskiem o dawnym USC Racławówka)."
+      next: "1) Odpis zupełny aktu ślubu (20.03.1947) z USC Warszawa — ujawni dokładną datę urodzenia; 2) akt zgonu (~1974) z USC Boguchwała / Rzeszów (d. Racławówka)."
     },
 
     /* ================= 2. WYTRYKOWSCY, ZAKRZEWSCY, KOBRZAKOWIE, RYBAKOWIE ================= */
@@ -1087,11 +1240,11 @@ window.FAMILY_DATA = {
   chapters: [
     {
       id: "baranowie",
-      shortTitle: "Baranowie i Mirkowie",
-      shortSub: "Chechły → Zwięczyca → Wąbrzeźno",
-      kicker: "Rozdział I · 5 pokoleń (ok. 1795 – lata 80. XX w.)",
-      title: "Od Chechłów pod Ropczycami do Zwięczycy i Wąbrzeźna",
-      lead: "Historia chłopów pańszczyźnianych z cyrkułu tarnowskiego, samotnej służącej, chłopca oddanego na wychowanie pod Rzeszów i nowego domu w Zwięczycy pod numerem 173.",
+      shortTitle: "Baranowie, Mirkowie i Rakowie",
+      shortSub: "Chechły · Zwięczyca → Warszawa · Wąbrzeźno",
+      kicker: "Rozdział I · 5 pokoleń (1768 – lata 80. XX w.)",
+      title: "Od Chechłów i dworu w Zwięczycy po Warszawę i Wąbrzeźno",
+      lead: "Historia dwóch podkarpackich nurtów splecionych w Zwięczycy pod numerem 173: chłopów z Chechłów pod Ropczycami oraz miejscowych Mirków i Raków — od zagrodnika z 1768 roku i kucharza dworskiego po warszawski ślub dziadków w 1947 roku.",
       sections: [
         {
           heading: "Chechły: pańszczyzna, rabacja i kolej (1795–1873)",
@@ -1115,6 +1268,28 @@ window.FAMILY_DATA = {
           }
         },
         {
+          heading: "Zwięczyca od 1768 roku: Rakowie, kucharz dworski Antoni Mirek i zagadka trzech nazwisk",
+          paragraphs: [
+            "Drugi korzeń tej gałęzi sięga w samej Zwięczycy XVIII wieku [dok]. W spisie domów z 1786 r. pod numerem 56 widnieje „Andr. Rak” — zagrodnik Andrzej Rak (ur. ok. 1768), który 11 listopada 1793 r. poślubił 19-letnią Barbarę z Gwizdaków [dok]. Ich syn Stefan (Szczepan) Rak, ochrzczony w Boże Narodzenie 25 grudnia 1795 r., po pierwszym małżeństwie z Marianną Standyło (1817, z zachowaną w księdze polską zgodą rodziców: „Jędrzey Rak Oyciec +, Mariana Gwizdakowna Matka +”) ożenił się powtórnie jako 53-letni wdowiec 20 listopada 1848 r. z 24-letnią wdową Marią Kuśtek z domu Michalską (ur. 29.11.1824, nieślubną córką Katarzyny Michalskiej) [dok]. Zbieg okoliczności z metryk: dokładnie w dniu narodzin swojej przyszłej żony (29.11.1824) Stefan trzymał do chrztu sąsiedzkie dziecko w akcie wpisanym linijkę wyżej na tej samej stronie księgi!",
+            "Z kolei najstarsi udokumentowani Mirkowie (nazwisko odimienne od staropolskiego członu Mir- = pokój, notowane w Polsce od 1210 r.) pojawili się w Zwięczycy przy dworze [dok]. Antoni Mirek (syn Piotra i Katarzyny) był kucharzem dworskim (coquus) w dworze Zwięczyca (dom nr 1 = Aula), gdzie 20 listopada 1837 r. poślubił 19-letnią Marię (ur. 1/2.01.1814, dom nr 98) — córkę Bartłomieja Piróga (vel Kuka) i Agnieszki z Gieroniów [dok]. Ponieważ jej ojciec używał obu nazwisk, w księgach zapisała się aż pod trzema postaciami: „Kuglanka” (1837), „Kuk” (1838) i „Piróg” (1875–1882). Antoni zmarł młodo na zapalenie płuc 25 września 1841 r. w wieku 25 lat — zaledwie dwa miesiące po śmierci starego kucharza dworskiego Antoniego Owczarskiego — osierocając 3-letniego syna Stanisława. Jego wdowa Maria nigdy nie wyszła ponownie za mąż i zmarła na gruźlicę w 1857 r. (pochowana bezpłatnie — gratis) [dok].",
+            "Sierota po kucharzu dworskim, Stanisław Mirek (ur. 24.03.1838 w dworze nr 1), poślubił 15 października 1866 r. inną sierotę — zaledwie 15-letnią Agnieszkę Rak (ur. 26.07.1851, za specjalną zgodą sądu opiekuńczego nr 7507) [dok]. Przez lata awansował z wyrobnika (mercenarius) na samodzielnego rolnika (agricola), wędrując z rodziną przez sześć numerów domów (1 → 9 → 6 → 108 → 73 → 173). Doczekali się dziesięciorga dzieci (1870–1893), w tym bliźniaczek urodzonych dzień przed Wigilią 23 grudnia 1875 r.: prababki Jadwigi i zmarłej po trzech dniach Marianny I [dok]."
+          ],
+          history: {
+            kicker: "Tło historyczne · Dwór, cholera 1855 i austriackie sądy opiekuńcze",
+            title: "Życie przy dworze nr 1, wielka epidemia cholery i pełnoletność w wieku 24 lat",
+            paragraphs: [
+              "W numeracji konskrypcyjnej galicyjskich wsi numer 1 zawsze należał do dworu (Aula) — centrum gospodarczego majątku, gdzie obok dziedzica mieszkali ekonom, lokaje, krawcy i kucharz dworski. Służba dworska (famuli aulici) tworzyła osobny krąg towarzyski — stąd świadkami na ślubie Antoniego Mirka (1837) i chrzestnymi jego syna Stanisława (1838) byli wyłącznie pracownicy dworu, a sam Antoni mógł przybyć z Rzeszowa lub sąsiednich dóbr.",
+              "W lecie 1855 r. przez Zwięczycę przeszła gwałtowna epidemia cholery (dziesiątki zgonów w ciągu kilku tygodni lipca i sierpnia — zmarły wówczas obie dorosłe córki Stefana Raka z pierwszego małżeństwa, a rok później sam Stefan). W prawie austriackim (ABGB) pełnoletność osiągano dopiero w wieku 24 lat: dlatego w 1837 r. na ślub 23-letniego Antoniego i 19-letniej Marii musieli wyrazić zgodę ich ojcowie, a w 1866 r. ślub 15-letniej sieroty Agnieszki Rak wymagał pisemnego dekretu sądu opiekuńczego (instantia pupillaris)."
+            ],
+            facts: [
+              { date: "1786", text: "Spis domów Zwięczycy w księdze ślubów: Andrzej Rak w domu nr 56" },
+              { date: "1837 / 1866", text: "Pełnoletność w Galicji od 24 lat — wymagana zgoda ojca lub sądu opiekuńczego" },
+              { date: "Lato 1855", text: "Wielka epidemia cholery w Zwięczycy (dziesiątki ofiar w lipcu i sierpniu)" },
+              { date: "1866–1901", text: "Awans Stanisława Mirka od wyrobnika do rolnika w domu nr 173" }
+            ]
+          }
+        },
+        {
           heading: "Marianna i dopisek ołówkiem z 1877 roku",
           paragraphs: [
             "Córka Mateusza i Marianny z Górów — Marianna Baran (ur. ok. 1854) — została służącą (ancilla) [dok]. 20 października 1877 r. w domu nr 85 na przedmieściu Średnie w Ropczycach urodziła nieślubnego syna Marcina (akt nr 50/1877) [dok]. Rubryka ojca pozostała pusta, a chłopiec otrzymał nazwisko matki.",
@@ -1123,23 +1298,24 @@ window.FAMILY_DATA = {
           callout: "W akcie chrztu Stefanii Baran z 1906 r. przy ojcu Marcinie widnieje łaciński skrót „filius ill. th.” (syn z nieprawego łoża), a nie skrót oznaczający zmarłą matkę — Marianna mogła więc jeszcze żyć w 1906 roku [dok]."
         },
         {
-          heading: "Zwięczyca nr 173: dom Mirków i rodzina Marcina",
+          heading: "Zwięczyca nr 173 i 117: dom Mirków, akt z 1914 r. i ślub w Warszawie (1947)",
           paragraphs: [
-            "Około 1900 r. Marcin Baran — pracujący jako robotnik i wyrobnik — poślubił miejscową dziewczynę ze Zwięczycy, Jadwigę Mirek (ur. ok. 1876), córkę Stanisława Mirka i Agnieszki z domu Rak [dok]. Zamieszkali w domu Mirków pod numerem 173, gdzie 6 kwietnia 1912 r. zmarła teściowa Marcina, 65-letnia Agnieszka Mirek [dok]. Rodzina Jadwigi — zwłaszcza siostra Katarzyna z mężem Jakubem Koziołem — trzymała do chrztu dzieci Marcina i Jadwigi: Franciszka (ur. 24.08.1901, później ślusarza) i Stefanię (ur. 25.10.1906) [dok].",
-            "W wojennym roku 1914 w Zwięczycy urodził się dziadek Stanisław Baran, syn Marcina [rodz]. Po II wojnie światowej poślubił Jadwigę z Wytrykowskich z podwarszawskiego Wołomina. Mieszkali w Zwięczycy (aż do 1 lipca 1976 r. należącej do gminy Racławówka, później Boguchwała, a od 2008 r. będącej dzielnicą Rzeszowa). Jadwiga zmarła ok. 1974 r., a Stanisław w latach 80., podczas odwiedzin u córki w Wąbrzeźnie na ziemi chełmińskiej, gdzie spoczął [rodz]."
+            "27 listopada 1900 r. w Zwięczycy (akt nr 9) 23-letni Marcin Baran poślubił 24-letnią Jadwigę Mirek (ur. 23.12.1875) i zamieszkał w domu Mirków nr 173 [dok]. Rodzina Jadwigi — najstarsza siostra Katarzyna (1870–1942) z mężem Jakubem Koziołem (żołnierzem 40 pp) oraz panna Aniela (Angela) Mirek (ur. 31.07.1882) — trzymała do chrztu dzieci Marcina i Jadwigi: Franciszka (ur. 24.08.1901, ślusarza), Stefanię (ur. 25.10.1906) oraz dziadka Stanisława Barana [dok].",
+            "Odnaleziony w Skanotece akt chrztu z 1914 r. (akt 53/1914) zamknął dwie największe zagadki tej gałęzi [dok]: potwierdził dokładną datę urodzenia Stanisława (2 listopada 1914 r., chrzest 14 listopada, dom nr 173) oraz jego rodziców Marcina i Jadwigę, a dopisek pod imieniem ujawnił niespodziewany fakt — dziadek nie brał ślubu pod Rzeszowem, lecz 20 marca 1947 r. w USC w Warszawie, a pełne imiona babci brzmiały Antonina Jadwiga Wytrykowska! (Ciekawostka paleograficzna: widniejąca u dołu rubryki chrzestnych data 27.11.1900 nie jest datą urodzenia chrzestnej Angeli, lecz datą ślubu rodziców — wpisaną w trzeciej kolumnie obok ich dat urodzin: 20.10.1877 i 23.12.1875.)",
+            "Prababka Jadwiga Baran zmarła w czasie okupacji 8 lutego 1941 r. na paraliż w domu nr 117 (należącym do rodziny jej brata Stanisława Mirka jr.) [dok]. Trzy lata później w tym samym domu nr 117 zginął od granatu podczas walk o Rzeszów (2 sierpnia 1944 r.) Józef Szalacha, drugi mąż wdowy po Stanisławie Mirku jr. [dok]. Po wojnie Stanisław Baran i Antonina Jadwiga z Wytrykowskich osiedli w Zwięczycy (do 1 VII 1976 r. w gminie Racławówka, później Boguchwała, od 2008 r. w granicach Rzeszowa). Babcia zmarła ok. 1974 r., a dziadek w latach 80. podczas odwiedzin u córki w Wąbrzeźnie, gdzie został pochowany [rodz]."
           ],
           history: {
             kicker: "Tło historyczne · Podrzeszowska wieś w XX wieku",
-            title: "Front I wojny, zakłady COP, pacyfikacja Zwięczycy i powojenne migracje",
+            title: "Front I wojny, zakłady COP, pacyfikacja 1943, walki 1944 i powojenne migracje",
             paragraphs: [
-              "Zwięczyca leżała u samych rogatek Rzeszowa, dlatego losy jej mieszkańców splotły się z historią miasta. W pierwszych miesiącach I wojny światowej (1914–1915) Rzeszów dwukrotnie zajmowały wojska rosyjskie, a w 1937 r. budowa Centralnego Okręgu Przemysłowego (m.in. wytwórni silników lotniczych PZL) przyniosła okolicy gwałtowny napływ pracy w przemyśle.",
-              "Podczas okupacji niemieckiej wieś przeżyła brutalną pacyfikację w nocy z 7 na 8 czerwca 1943 r. — rozstrzelano wówczas 19 mieszkańców, a ok. 24–25 wywieziono do obozu w Pustkowie. Po 1945 r. powojenne przemieszczenia ludności połączyły Podkarpacie z Mazowszem i Pomorzem: stąd małżeństwo Stanisława z Jadwigą z Wołomina oraz późniejsze więzi rodzinne z Wąbrzeźnem."
+              "Zwięczyca leżała u samych rogatek Rzeszowa, dlatego losy jej mieszkańców splotły się z historią miasta. Gdy 2 listopada 1914 r. rodził się dziadek Stanisław, Rzeszów był właśnie po pierwszej i tuż przed drugą okupacją rosyjską (jesień 1914 – maj 1915). W 1937 r. budowa Centralnego Okręgu Przemysłowego (m.in. wytwórni silników lotniczych PZL) przyniosła okolicy gwałtowny napływ pracy w przemyśle.",
+              "W księdze zgonów Zwięczycy z lat 1937–1945 zapisały się najtragiczniejsze dni wsi: w nocy z 7 na 8 czerwca 1943 r. podczas niemieckiej pacyfikacji rozstrzelano 19 mieszkańców (w księdze stoją rząd za rzędem z dopiskiem „zastrzelony”), a na przełomie lipca i 2 sierpnia 1944 r. kilkanaście osób zginęło od granatów i ostrzału podczas walk frontowych o Rzeszów. Po 1945 r. powojenne podróże i migracje połączyły Podkarpacie z Warszawą, Wołominem i Wąbrzeźnem."
             ],
             facts: [
-              { date: "1914–1915", text: "Dwukrotna okupacja rosyjska Rzeszowa (jesień 1914 – maj 1915)" },
-              { date: "1937", text: "Budowa fabryki silników lotniczych PZL w ramach COP w Rzeszowie" },
+              { date: "XI 1914", text: "Narodziny Stanisława Barana w cieniu I wojny i frontu pod Rzeszowem" },
               { date: "7/8.06.1943", text: "Niemiecka pacyfikacja Zwięczycy (19 rozstrzelanych, wywózki do Pustkowa)" },
-              { date: "1976 / 2008", text: "Zmiana przynależności: gmina Racławówka → Boguchwała (1976) → Rzeszów (2008)" }
+              { date: "31.07–02.08.1944", text: "Walki o Rzeszów — ofiary ostrzału i granatów w Zwięczycy (m.in. dom 117)" },
+              { date: "20.03.1947", text: "Ślub Stanisława Barana i Antoniny Jadwigi Wytrykowskiej w USC Warszawa" }
             ]
           }
         }
@@ -1377,6 +1553,56 @@ window.FAMILY_DATA = {
       details: "Parafia Kobyłka, akt 17/1911 (ks. Stefan Karczewski). Świadkowie: szwagier Jan Maciołek (30 l.) i brat panny młodej Stanisław Rybak (26 l.). Osobiście obecny ojciec Wiktorii, Jan Rybak."
     },
     {
+      id: "zwieczyca-1793",
+      year: "1793",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "Ślub Andrzeja Raka i Barbary z Gwizdaków (1793)",
+      file: "zwieczyca_1793_slub_andrzej_rak_barbara_gwizdak.jpg",
+      summary: "Zwięczyca nr 19, 11 listopada 1793 r. Najstarszy skan w kronice: Andrzej Rak (25 l., ur. ok. 1768) × Barbara Gwizdak (19 l., ur. ok. 1774).",
+      details: "Skanoteka Rzeszów-Fara, id4767 sygn. 4550, plik 013.jpg, s. 20 (prawa strona, dolny wpis). Świadkowie: Jan Gwizdak i Jakub Szczepanik. Na początku tej samej księgi znajduje się spis domów Zwięczycy z 1786 r. z „Andr. Rakiem” pod nr 56."
+    },
+    {
+      id: "zwieczyca-1795",
+      year: "1795",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "Bożonarodzeniowy chrzest Stefana Raka (25.12.1795)",
+      file: "zwieczyca_1795_chrzest_stefan_rak.jpg",
+      summary: "Zwięczyca nr 56, 25 grudnia 1795 r. Syn Andrzeja Raka i Barbary z Gwizdaków, ochrzczony w Boże Narodzenie (wigilia św. Szczepana).",
+      details: "Skanoteka Rzeszów-Fara, id4767 sygn. 3545, plik 028.jpg, s. 246 (prawa strona, 2. wpis). Chrzestni: Antoni Rak i Justyna Samkówna. Ojciec Agnieszki Rak (1851–1912)."
+    },
+    {
+      id: "zwieczyca-1837",
+      year: "1837",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "Ślub kucharza dworskiego Antoniego Mirka i Marii (1837)",
+      file: "zwieczyca_1837_slub_antoni_mirek_maria_kuglanka.jpg",
+      summary: "Zwięczyca nr 1 (dwór), 20 listopada 1837 r. Antoni Mirek (23 l., s. Piotra i Katarzyny) × Maria Kuglanka / Piróg-Kuk (19 l., c. Bartłomieja i Agnieszki).",
+      details: "Skanoteka Rzeszów-Fara, id4767 sygn. 4550, plik 047.jpg, s. 84 (dolny wpis). Zawiera adnotację o zgodzie obu ojców (Piotra i Bartłomieja) na ślub małoletnich poniżej 24. roku życia. Świadkowie ze służby dworskiej: krawiec Antoni Stachowski i służący Józef Gładziński."
+    },
+    {
+      id: "zwieczyca-1848",
+      year: "1848",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "2. ślub Stefana Raka i Marii z Michalskich (akt 10/1848)",
+      file: "zwieczyca_1848_slub_10_stefan_rak_maria_michalska.jpg",
+      summary: "Zwięczyca nr 56, 20 listopada 1848 r. 53-letni wdowiec Stefan Rak (s. Andrzeja i Barbary Gwizdak) × 24-letnia wdowa Maria Kuśtek (nieśl. c. Katarzyny Michalskiej).",
+      details: "Skanoteka Rzeszów-Fara, id4767 sygn. 4550, plik 059.jpg, s. 109 (prawa strona, nr 10). Ciekawostka: 24 lata wcześniej, dokładnie w dniu narodzin Marii (29.11.1824), Stefan był chrzestnym sąsiadki linijkę wyżej w księdze chrztów."
+    },
+    {
+      id: "zwieczyca-1866",
+      year: "1866",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "Ślub Stanisława Mirka i 15-letniej Agnieszki Rak (1866)",
+      file: "zwieczyca_1866_slub_11_stanislaw_mirek_agnieszka_rak.jpg",
+      summary: "Zwięczyca nr 9, 15 października 1866 r. Stanisław Mirek (28 l., s. zm. Antoniego i Marii) × Agnieszka Rak (ur. 1851, c. zm. Stefana i Marii Michalskiej).",
+      details: "Skanoteka Rzeszów-Fara, id4767 sygn. 4550, plik 094.jpg, s. 179 (prawa strona, nr 11). Zawiera powołanie na dekret sądu opiekuńczego z 19.09.1866 nr 7507 (zgoda na ślub małoletniej sieroty). Świadkowie: Marcin Naworol i Stanisław Rak."
+    },
+    {
       id: "zwieczyca-1895",
       year: "1895",
       region: "zwieczyca",
@@ -1387,6 +1613,16 @@ window.FAMILY_DATA = {
       details: "AP Rzeszów, Rzeszów-Fara, pag. 276. Zachowany w archiwum dla jasnego rozgraniczenia linii Baranów w Zwięczycy (nie mieszać z linią Marcina Barana i Jadwigi Mirek). Na marginesie adnotacja o ślubie 10.08.1912."
     },
     {
+      id: "zwieczyca-1900",
+      year: "1900",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "Ślub Marcina Barana i Jadwigi Mirek (akt 9/1900)",
+      file: "zwieczyca_1900_slub_9_marcin_baran_jadwiga_mirek.jpg",
+      summary: "Zwięczyca, 27 listopada 1900 r. Marcin Baran (23 l., ur. 20.10.1877 Ropczyce, nieśl. s. Marianny c. Mateusza i Marii Góry) × Jadwiga Mirek (24 l., ur. 23.12.1875).",
+      details: "Skanoteka Rzeszów-Zwięczyca, id5875 sygn. 4500, plik 044.jpg, poz. 9. Ostateczne ogniwo łączące Chechły/Ropczyce z domem Mirków nr 173 w Zwięczycy. Świadkowie: Franciszek Pięta [?] i szwagier Jakub Kozioł."
+    },
+    {
       id: "zwieczyca-1901",
       year: "1901",
       region: "zwieczyca",
@@ -1394,7 +1630,7 @@ window.FAMILY_DATA = {
       title: "Urodzenie Franciszka Barana (akt 35/1901)",
       file: "zwieczyca_1901_urodzenie_35_franciszek_baran.jpg",
       summary: "Zwięczyca nr 173, 24 sierpnia 1901 r. Syn Marcina Barana (24 l., nieślubnego syna Marii Baran) i Jadwigi z d. Mirek (25 l., c. Stanisława i Agnieszki z d. Rak).",
-      details: "AP Rzeszów, Rzeszów-Fara, pag. 49. Zapis „cop. 1” wskazuje na ślub rodziców ok. 1900 r. Chrzestnym był szwagier Jadwigi — Jakub Kozioł. Na sąsiedniej str. 50 pod datą 27/8 1901 widnieje Franciszek Prasa (źródło omyłki w akcie ślubu z 1926 r.)."
+      details: "AP Rzeszów, Rzeszów-Fara, pag. 49. Zapis „cop. 1” potwierdza ślub rodziców 27.11.1900. Chrzestnym był szwagier Jadwigi — Jakub Kozioł. Na sąsiedniej str. 50 pod datą 27/8 1901 widnieje Franciszek Prasa (źródło omyłki w akcie ślubu z 1926 r.)."
     },
     {
       id: "zwieczyca-1906",
@@ -1407,6 +1643,16 @@ window.FAMILY_DATA = {
       details: "AP Rzeszów, Rzeszów-Fara, pag. 283 (skan 168). Zapis „cop. a. 6” (6 lat po ślubie); chrzestna Katarzyna Kozioł (rodzona siostra Jadwigi). Powiększenie potwierdziło odczyt „filius ill. th.” (nieślubny, bez informacji o zgonie matki Marii)."
     },
     {
+      id: "zwieczyca-1914",
+      year: "1914",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "Urodzenie Stanisława Barana + dopisek o ślubie 1947 (akt 53/1914)",
+      file: "zwieczyca_1914_urodzenie_53_stanislaw_baran.jpg",
+      summary: "Zwięczyca nr 173, 2 listopada 1914 r. (chrzest 14.11). Syn Marcina Barana i Jadwigi Mirek; chrzestni: Jan Rączy i Aniela Mirek (panna, ur. 1882).",
+      details: "Skanoteka Zwięczyca, id6086 sygn. 3500, plik 019.jpg, s. 37 (prawa strona, akt 53). Pod imieniem cenny dopisek: „Zawarł związek małżeński w U.S.C. w Warszawie dnia 20.III.1947 r. z Antoniną Jadwigą Wytrykowską”. U dołu kolumn stoją trzy daty rodziców: 20/10 1877 | 23/12 1875 | 27/11 1900 (ich ślub)."
+    },
+    {
       id: "zwieczyca-1926",
       year: "1926",
       region: "zwieczyca",
@@ -1415,6 +1661,16 @@ window.FAMILY_DATA = {
       file: "zwieczyca_1926_slub_130_franciszek_baran_wiktoria_dronka.jpg",
       summary: "Zwięczyca, 20 listopada 1926 r. Ślusarz Franciszek Baran (s. Marcina i Jadwigi Mirek) × Wiktoria Dronka (ur. 1896, c. Jana i Katarzyny Kmerek).",
       details: "AP Rzeszów, Rzeszów-Fara, pag. 165. Brak skrótu „p.d.” przy Marcinie i Jadwidze wskazuje, że oboje rodzice najpewniej żyli jeszcze w listopadzie 1926 r."
+    },
+    {
+      id: "zwieczyca-1941",
+      year: "1941",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "Zgon Jadwigi Baran z d. Mirek (akt 1/1941)",
+      file: "zwieczyca_1941_zgon_1_jadwiga_baran_mirek.jpg",
+      summary: "Zwięczyca nr 117, 8 lutego 1941 r. (pogrzeb 11.02, ks. St. Trybus). Jadwiga Baran, ur. 23.12.1875, c. Stanisława Mirka i Agnieszki Rak; przyczyna: paraliż.",
+      details: "Skanoteka Zwięczyca, id5875 sygn. 5505, plik 007.jpg (prawa strona, akt 1/1941). Zmarła w domu nr 117, należącym do rodziny jej brata Stanisława Mirka jr. (w tym samym domu w 1944 r. zginął od granatu Józef Szalacha)."
     },
     {
       id: "lancut-1891",
@@ -1473,16 +1729,20 @@ window.FAMILY_DATA = {
     ],
     leads: [
       {
-        name: "Stanisław Baran (ur. 1914 – zm. lata 80.)",
+        name: "Stanisław Baran (02.11.1914 – zm. lata 80.)",
         place: "Cmentarz w Wąbrzeźnie (zmarł podczas odwiedzin u córki). Do ustalenia kwatera i data w USC Wąbrzeźno / kancelarii parafialnej."
+      },
+      {
+        name: "Antonina Jadwiga Baran z Wytrykowskich (ślub 20.03.1947 – zm. ok. 1974)",
+        place: "Cmentarz parafialny w Zwięczycy (par. św. Józefa), cmentarz komunalny Rzeszów-Zwięczyca lub Boguchwała."
+      },
+      {
+        name: "Jadwiga Baran z Mirków (23.12.1875 – 08.02.1941)",
+        place: "Cmentarz parafialny w Zwięczycy (pogrzeb 11.02.1941 odprawił ks. St. Trybus) — sprawdzić w kancelarii parafialnej."
       },
       {
         name: "Jan Górak (1908 – 23.11.1966)",
         place: "Najpewniej Cmentarz Parafialny w Soninie (par. św. Jana Chrzciciela) lub zapasowo Łańcut."
-      },
-      {
-        name: "Jadwiga Baran z Wytrykowskich (zm. ok. 1974)",
-        place: "Cmentarz parafialny w Zwięczycy (par. św. Józefa), cmentarz komunalny Rzeszów-Zwięczyca lub Boguchwała."
       },
       {
         name: "Stanisław i Wiktoria Wytrykowscy (zm. ok. 1929–45 i 1962)",
@@ -1497,16 +1757,20 @@ window.FAMILY_DATA = {
 
   offlineQueue: [
     {
-      inst: "AP Rzeszów (zespół 59/1132/0) / par. Rzeszów-Fara",
-      task: "Akt urodzenia Stanisława Barana (1914, Zwięczyca) oraz ślub Marcina Barana i Jadwigi Mirek (ok. 1900)."
+      inst: "USC Warszawa",
+      task: "Odpis zupełny aktu ślubu Stanisława Barana i Antoniny Jadwigi Wytrykowskiej z 20.03.1947 r. (ujawni datę urodzenia babci i adresy z 1947 r.)."
     },
     {
       inst: "USC Boguchwała / USC Rzeszów (d. USC Racławówka)",
-      task: "Odpis zupełny ślubu Stanisława i Jadwigi (~1945–47) i zgonu Jadwigi (~1974) — zaznaczyć przynależność Zwięczycy do gminy Racławówka do 1 VII 1976 r."
+      task: "Odpis zupełny aktu zgonu Antoniny Jadwigi Baran (~1974) oraz ewentualny zgon Marcina Barana (jeśli zmarł po 1945 r.) — zaznaczyć przynależność Zwięczycy do gminy Racławówka do 1 VII 1976 r."
+    },
+    {
+      inst: "AP Rzeszów — kataster i zgony Zwięczycy",
+      task: "Księga zgonów Zwięczycy 1925–1936 (59/1132/0/-/46, skany 116–181: zgon Stanisława Mirka i ew. Marcina Barana) oraz kataster Zwięczycy (59/1313/0: mapy 1849–54 /-/3314 i 1894 /-/4134, spis posiadaczy /392/804 — lokalizacja domów nr 1, 9, 56, 117 i 173)."
     },
     {
       inst: "USC Wąbrzeźno",
-      task: "Odpis zupełny aktu zgonu Stanisława Barana (lata 80.) — poda dokładną datę śmierci i rodziców."
+      task: "Odpis zupełny aktu zgonu Stanisława Barana (ur. 02.11.1914, zm. lata 80.) — poda dokładną datę śmierci i miejsce pochówku."
     },
     {
       inst: "UK Probate / The London Gazette / GRO / CMJW Opole",

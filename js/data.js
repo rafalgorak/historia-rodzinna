@@ -1753,6 +1753,16 @@ window.FAMILY_DATA = {
       details: "AP Rzeszów, Rzeszów-Fara, pag. 283 (skan 168). Zapis „cop. a. 6” (6 lat po ślubie); chrzestna Katarzyna Kozioł (rodzona siostra Jadwigi). Powiększenie potwierdziło odczyt „filius ill. th.” (nieślubny, bez informacji o zgonie matki Marii)."
     },
     {
+      id: "zwieczyca-1912",
+      year: "1912",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "Zgon Agnieszki Mirek z d. Rak (akt 8/1912)",
+      file: "zwieczyca_1912_zgon_8_agnieszka_mirek.jpg",
+      summary: "Zwięczyca nr 173, 6 kwietnia 1912 r. (pogrzeb 9.04, ks. Fr. Lonc). „Agnes Mirek, uxor Stanislai” — Agnieszka Mirek, żona Stanisława; przyczyna: reumatyzm (Rheumatismus, SStis provisa).",
+      details: "AP Rzeszów, SzwA 59/1132/0/-/46, pag. 80, skan 83 (poz. 8). W akcie podano wiek 65 lat („65 annorum”), jednak jej akt chrztu z 26.07.1851 r. rozstrzyga, że miała 60 lat. Potwierdza, że dom nr 173 był domem Mirków i że Stanisław Mirek żył jeszcze w kwietniu 1912 r."
+    },
+    {
       id: "zwieczyca-1914",
       year: "1914",
       region: "zwieczyca",

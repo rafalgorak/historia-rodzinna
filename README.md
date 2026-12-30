@@ -10,7 +10,7 @@ Prywatne repozytorium robocze ze stroną rodzinną i interaktywnym drzewem genea
   1. **Kronika** — wprowadzenie, 4 główne gałęzie i oś czasu od ok. 1795 r.
   2. **Drzewo rodzinne** — interaktywne drzewo z połączeniami SVG, wyszukiwarką, filtrami (`Linie główne`, `Groby`, `Zagadki [?]`) i panelem źródeł.
   3. **Opowieści gałęzi** — 4 zredagowane rozdziały narracyjne dla rodziny i dzieci.
-  4. **Archiwum skanów** — 14 odczytanych skanów metrykalnych z powiększanym podglądem (lightbox) oraz 2 opracowania PDF.
+  4. **Archiwum skanów** — 38 odczytanych skanów metrykalnych z powiększanym podglądem (lightbox) oraz 2 opracowania PDF.
   5. **Mogiły i kwerendy** — potwierdzone groby, tropy cmentarne i kolejka archiwów/USC.
 - **`css/style.css`** — czysty CSS w ciepłym, archiwalno-redakcyjnym stylu.
 - **`js/data.js`** — wszystkie zweryfikowane dane źródłowe (`[dok]`, `[rodz]`, `[?]`) w jednym pliku (łatwa edycja i rozbudowa).

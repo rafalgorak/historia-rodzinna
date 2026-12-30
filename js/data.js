@@ -1573,6 +1573,36 @@ window.FAMILY_DATA = {
       details: "Skanoteka Rzeszów-Fara, id4767 sygn. 3545, plik 028.jpg, s. 246 (prawa strona, 2. wpis). Chrzestni: Antoni Rak i Justyna Samkówna. Ojciec Agnieszki Rak (1851–1912)."
     },
     {
+      id: "zwieczyca-1814",
+      year: "1814",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "Urodzenie Marianny Piróg vel Kuk (1814)",
+      file: "zwieczyca_1814_urodzenie_marianna_pirog_kuk.jpg",
+      summary: "Zwięczyca nr 98, 1/2 stycznia 1814 r. Marianna, córka Bartłomieja Piróga (vel Kuka) i Agnieszki z Gieroniów — przyszła żona Antoniego Mirka.",
+      details: "Skanoteka Rzeszów-Fara, id4767 sygn. 3545, plik 059.jpg. Rozwiązuje zagadkę „trzech nazwisk” (Kuglanka 1837 / Kuk 1838 / Piróg 1875–82) — ta sama para występuje w księdze wymiennie jako Kuk i Piróg."
+    },
+    {
+      id: "zwieczyca-1817",
+      year: "1817",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "1. ślub Stefana Raka i Marianny Standyło (1817)",
+      file: "zwieczyca_1817_slub_stefan_rak_marianna_standylo.jpg",
+      summary: "Zwięczyca nr 56, 17 listopada 1817 r. Pierwsze małżeństwo Stefana Raka (s. Andrzeja i Barbary Gwizdak) z Marianną Standyło.",
+      details: "Skanoteka Rzeszów-Fara, id4767 sygn. 4550, plik 029.jpg. Z tego małżeństwa pochodzili Szymon (śl. 1839 i 1848), Wiktoria (†1855) i starsza Agnieszka I (†1855 w epidemii cholery)."
+    },
+    {
+      id: "zwieczyca-1824",
+      year: "1824",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "Urodzenie Marii (Marianny) Michalskiej (1824)",
+      file: "zwieczyca_1824_urodzenie_maria_michalska.jpg",
+      summary: "Zwięczyca nr 43, 29 listopada 1824 r. Nieślubna córka Katarzyny Michalskiej (c. Franciszka Michalskiego) — późniejsza 2. żona Stefana Raka.",
+      details: "Skanoteka Rzeszów-Fara, id4767 sygn. 3545, plik 078.jpg, s. 345. Ciekawostka: linijkę wyżej tego samego dnia jako chrzestny sąsiadki widnieje Stefan Rak — jej przyszły mąż z 1848 r."
+    },
+    {
       id: "zwieczyca-1837",
       year: "1837",
       region: "zwieczyca",
@@ -1581,6 +1611,36 @@ window.FAMILY_DATA = {
       file: "zwieczyca_1837_slub_antoni_mirek_maria_kuglanka.jpg",
       summary: "Zwięczyca nr 1 (dwór), 20 listopada 1837 r. Antoni Mirek (23 l., s. Piotra i Katarzyny) × Maria Kuglanka / Piróg-Kuk (19 l., c. Bartłomieja i Agnieszki).",
       details: "Skanoteka Rzeszów-Fara, id4767 sygn. 4550, plik 047.jpg, s. 84 (dolny wpis). Zawiera adnotację o zgodzie obu ojców (Piotra i Bartłomieja) na ślub małoletnich poniżej 24. roku życia. Świadkowie ze służby dworskiej: krawiec Antoni Stachowski i służący Józef Gładziński."
+    },
+    {
+      id: "zwieczyca-1838",
+      year: "1838",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "Urodzenie Stanisława Mirka w dworze (1838)",
+      file: "zwieczyca_1838_urodzenie_stanislaw_mirek.jpg",
+      summary: "Zwięczyca nr 1 (dwór), 24 marca 1838 r. Syn kucharza dworskiego Antoniego Mirka i Marii z Pirógów/Kuków.",
+      details: "Skanoteka Rzeszów-Fara, id4767 sygn. 3595, plik 003.jpg. Chrzestni ze służby dworskiej (famuli aulici). Ojciec Jadwigi Mirek (1875–1941)."
+    },
+    {
+      id: "zwieczyca-1841",
+      year: "1841",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "Zgon kucharza dworskiego Antoniego Mirka (1841)",
+      file: "zwieczyca_1841_zgon_antoni_mirek.jpg",
+      summary: "Zwięczyca nr 1 (dwór), 25 września 1841 r. (poch. 27.09). Antoni Mirek, lat 25, przyczyna: zapalenie płuc (Lungenentzündung).",
+      details: "Skanoteka Rzeszów-Fara, id4767 sygn. 5550, plik 068.jpg. Zmarł młodo, osierocając 3-letniego syna Stanisława i wdowę Marię."
+    },
+    {
+      id: "zwieczyca-1847",
+      year: "1847",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "1. ślub Marii Michalskiej i Piotra Kuśtka (1847)",
+      file: "zwieczyca_1847_slub_maria_michalska_piotr_kustek.jpg",
+      summary: "Zwięczyca nr 52, 25 października 1847 r. Maria Michalska (23 l.) × wyrobnik Piotr Kuśtek (27 l.), który zmarł w ciągu roku.",
+      details: "Skanoteka Rzeszów-Fara, id4767 sygn. 4550, plik 057.jpg. Wyjaśnia nazwisko „Kuśtek”, pod którym Maria wstąpiła w drugie małżeństwo ze Stefanem Rakiem w listopadzie 1848 r."
     },
     {
       id: "zwieczyca-1848",
@@ -1593,6 +1653,36 @@ window.FAMILY_DATA = {
       details: "Skanoteka Rzeszów-Fara, id4767 sygn. 4550, plik 059.jpg, s. 109 (prawa strona, nr 10). Ciekawostka: 24 lata wcześniej, dokładnie w dniu narodzin Marii (29.11.1824), Stefan był chrzestnym sąsiadki linijkę wyżej w księdze chrztów."
     },
     {
+      id: "zwieczyca-1851",
+      year: "1851",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "Urodzenie Agnieszki Rak (1851)",
+      file: "zwieczyca_1851_urodzenie_agnieszka_rak.jpg",
+      summary: "Zwięczyca nr 36, 26 lipca 1851 r. Córka Stefana Raka i Marii z Michalskich — późniejsza żona Stanisława Mirka i matka Jadwigi.",
+      details: "Skanoteka Rzeszów-Fara, id4767 sygn. 3595, plik 029.jpg. Rozstrzyga dokładny wiek Agnieszki (miała 15 lat w dniu ślubu w 1866 r. i 60 lat w chwili zgonu w 1912 r.)."
+    },
+    {
+      id: "zwieczyca-1856",
+      year: "1856",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "Zgon Stefana Raka (1856)",
+      file: "zwieczyca_1856_zgon_stefan_rak.jpg",
+      summary: "Zwięczyca nr 9, 2 października 1856 r. Stefan Rak, lat 61, chałupnik (casarius), wdowiec; przyczyna: starość.",
+      details: "Skanoteka Rzeszów-Fara, id4767 sygn. 5600, plik 014.jpg. Zmarł rok po epidemii cholery 1855 r., w której stracił dwie dorosłe córki z pierwszego małżeństwa, osierocając 5-letnią Agnieszkę."
+    },
+    {
+      id: "zwieczyca-1857",
+      year: "1857",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "Zgon Marii z Pirógów/Kuków Mirkowej (1857)",
+      file: "zwieczyca_1857_zgon_maria_mirek.jpg",
+      summary: "Zwięczyca nr 9, 3 maja 1857 r. Maria Mirkowa (44 l.), wdowa po kucharzu dworskim Antonim Mirku; przyczyna: gruźlica płuc (Phthisis pulmonalis).",
+      details: "Skanoteka Rzeszów-Fara, id4767 sygn. 5600, plik 015.jpg. Pochowana bezpłatnie (gratis) jako uboga wdowa; w tym samym domu nr 9 zmarł pół roku wcześniej Stefan Rak."
+    },
+    {
       id: "zwieczyca-1866",
       year: "1866",
       region: "zwieczyca",
@@ -1601,6 +1691,26 @@ window.FAMILY_DATA = {
       file: "zwieczyca_1866_slub_11_stanislaw_mirek_agnieszka_rak.jpg",
       summary: "Zwięczyca nr 9, 15 października 1866 r. Stanisław Mirek (28 l., s. zm. Antoniego i Marii) × Agnieszka Rak (ur. 1851, c. zm. Stefana i Marii Michalskiej).",
       details: "Skanoteka Rzeszów-Fara, id4767 sygn. 4550, plik 094.jpg, s. 179 (prawa strona, nr 11). Zawiera powołanie na dekret sądu opiekuńczego z 19.09.1866 nr 7507 (zgoda na ślub małoletniej sieroty). Świadkowie: Marcin Naworol i Stanisław Rak."
+    },
+    {
+      id: "zwieczyca-1875",
+      year: "1875",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Zwięczyca",
+      title: "Urodzenie bliźniaczki Jadwigi Mirek (1875)",
+      file: "zwieczyca_1875_urodzenie_jadwiga_mirek.jpg",
+      summary: "Zwięczyca nr 6, 23 grudnia 1875 r. Jadwiga, córka Stanisława Mirka i Agnieszki z d. Rak; urodzona jako bliźniaczka (siostra Marianna I zmarła po 3 dniach).",
+      details: "Skanoteka Rzeszów-Zwięczyca, id5875 sygn. 3500, plik 015.jpg. Przyszła żona Marcina Barana i matka Stanisława Barana (1914)."
+    },
+    {
+      id: "ropczyce-1877",
+      year: "1877",
+      region: "zwieczyca",
+      regionLabel: "Podkarpacie · Ropczyce / Zwięczyca",
+      title: "Urodzenie Marcina Barana + dopisek o Zwięczycy (akt 50/1877)",
+      file: "ropczyce_1877_urodzenie_50_marcin_baran.jpg",
+      summary: "Ropczyce-Fara, przedm. Średnie nr 85, 20 października 1877 r. (chrzest 24.10). Nieślubny syn służącej Marianny Baran (c. Mateusza i Marii z Gór).",
+      details: "Skanoteka Ropczyce-Fara, id5664 sygn. 3580, plik 040.jpg, pag. 67. Pod wpisem kluczowy dopisek ołówkiem: „wychowany w Zwięczycach pod Rzeszowem” — łącznik między Chechłami/Ropczycami a Zwięczycą nr 173."
     },
     {
       id: "zwieczyca-1895",
@@ -1683,6 +1793,16 @@ window.FAMILY_DATA = {
       details: "Skanoteka Łańcut-Fara, sygn. 4510, plik 003.jpg. Zachowany jako materiał porównawczy dla nazwisk Górak i Jucha w parafii Łańcut-Fara."
     },
     {
+      id: "lancut-1909",
+      year: "1909",
+      region: "lancut",
+      regionLabel: "Podkarpacie · Wola Dalsza / Łańcut",
+      title: "Ślub Józefa Więcka i Józefy Fryń (akt 1/1909)",
+      file: "lancut_1909_slub_1_jozef_wiecek_jozefa_fryn.jpg",
+      summary: "Wola Dalsza nr 129, 13 stycznia 1909 r. Józef Więcek (ur. 24.03.1870, s. Tomasza i Marii Kozdroń) × Józefa Fryń (ur. 15.02.1884 [?], c. Walentego i Anastazji Borcz).",
+      details: "Skanoteka Łańcut-Fara, id5104 sygn. 4525, plik 025.jpg, pag. 72. Rodzice Zofii Więcek (1913). Świadkowie: Wawrzyniec Szuberla i Władysław Maczuga."
+    },
+    {
       id: "lancut-1915",
       year: "1915",
       region: "lancut",
@@ -1691,6 +1811,36 @@ window.FAMILY_DATA = {
       file: "lancut_1915_zgon_22_dominik_gorak.jpg",
       summary: "Sonina nr 134, 30 marca 1915 r. 14-dniowy syn Tomasza Góraka i Katarzyny z d. Jucha; przyczyna zgonu: zapalenie płuc.",
       details: "Skanoteka Łańcut-Fara, sygn. 5515, plik 042.jpg, pag. 85. Szóste dziecko Tomasza i Katarzyny zmarłe w wieku niemowlęcym."
+    },
+    {
+      id: "lancut-1918",
+      year: "1918",
+      region: "lancut",
+      regionLabel: "Podkarpacie · Wola Dalsza / Łańcut",
+      title: "Zgon Anastazji Fryń z d. Borcz (akt 4/1918)",
+      file: "lancut_1918_zgon_4_anastazja_fryn.jpg",
+      summary: "Wola Dalsza nr 106, 19 lutego 1918 r. (poch. 21.02). Anastazja z Borczów (lat 67, ur. ok. 1850/51), żona Walentego Frynia; przyczyna: astma.",
+      details: "Skanoteka Łańcut-Fara, id5104 sygn. 5524, plik 055.jpg. Matka Józefy Więcek z d. Fryń (babcia Zofii Górak z d. Więcek)."
+    },
+    {
+      id: "lancut-1920",
+      year: "1920",
+      region: "lancut",
+      regionLabel: "Podkarpacie · Wola Dalsza / Łańcut",
+      title: "Zgon Walentego Frynia (akt 2/1920)",
+      file: "lancut_1920_zgon_2_walenty_fryn.jpg",
+      summary: "Wola Dalsza nr 106, 25 lutego 1920 r. (poch. 27.02). Walenty Fryń, w akcie data ur. 16.04.1843 (wiek wpisany 72 l.), wdowiec po Anastazji Borcz; przyczyna: Marasmus.",
+      details: "Skanoteka Łańcut-Fara, id5104 sygn. 5524, plik 058.jpg. Zmarł niemal dokładnie dwa lata po swojej żonie Anastazji."
+    },
+    {
+      id: "lancut-1926",
+      year: "1926",
+      region: "lancut",
+      regionLabel: "Podkarpacie · Sonina / Łańcut",
+      title: "Zgon Tomasza Góraka (akt 13/1926)",
+      file: "lancut_1926_zgon_13_tomasz_gorak.jpg",
+      summary: "Sonina nr 134, 15 czerwca 1926 r. (poch. 16.06). Tomasz Górak (lat 59, ur. ok. 1867), mąż Katarzyny z Juchów, ojciec Jana Góraka; przyczyna: zapalenie płuc.",
+      details: "Skanoteka Łańcut-Fara, id5104 sygn. 5515, plik 059.jpg, pag. 120."
     },
     {
       id: "lancut-1930",
@@ -1711,6 +1861,16 @@ window.FAMILY_DATA = {
       file: "lancut_1937_slub_3_jan_gorak_zofia_wiecek.jpg",
       summary: "Głuchów, 29 kwietnia 1937 r. Jan Górak (Sonina 134, ur. 15.06.1908) × Zofia Więcek (Wola Dalsza / Głuchów 7, ur. 01.05.1913).",
       details: "Skanoteka Łańcut-Fara, sygn. 4510, plik 051.jpg, pag. 100. Zawiera cenny dopisek USC Łańcut niebieskim długopisem: „M. zmarł dnia 23.11.1966 r. w Soninie. Akt zg. USC Łańcut 299/66” (lub 279/66)."
+    },
+    {
+      id: "lancut-1940",
+      year: "1940",
+      region: "lancut",
+      regionLabel: "Podkarpacie · Sonina / Łańcut",
+      title: "Zgon Katarzyny Górak z d. Jucha (akt 12/1940)",
+      file: "lancut_1940_zgon_12_katarzyna_gorak.jpg",
+      summary: "Sonina nr 134, 3 września 1940 r. (poch. 05.09). Katarzyna Górak z d. Jucha (ur. 18.05.1872), wdowa po Tomaszu, matka Jana Góraka; przyczyna: marasmus.",
+      details: "Skanoteka Łańcut-Fara, id5104 sygn. 5515, plik 078.jpg, pag. 157."
     }
   ],
 
